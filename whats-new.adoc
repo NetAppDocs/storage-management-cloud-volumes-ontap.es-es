@@ -20,6 +20,25 @@ Las mejoras descritas en esta página son específicas de la gestión de Cloud V
 
 
 
+[[24-november-2026]]
+== 24 noviembre 2026
+
+
+
+[[support-for-denmark-east-and-india-south-central-regions-in-azure]]
+=== Compatibilidad con las regiones Denmark East e India South Central en Azure
+
+Ya puedes implementar Cloud Volumes ONTAP 9.12.1 GA y versiones posteriores en las regiones Denmark East (denmarkeast) e India South Central (indiasouthcentral) de Azure. Se admiten los siguientes tipos de implementación:
+
+* Clúster de un solo nodo
+* HA en una única zona de disponibilidad mediante almacenamiento con redundancia local (LRS)
+* HA en varias zonas de disponibilidad mediante almacenamiento con redundancia por zona (ZRS) - solo para India South Central
+
+
+Para consultar la lista de todas las regiones compatibles, visita https://www.netapp.com/cloud-volumes-ontap/supported-regions/["Mapa de regiones globales en Azure"^].
+
+
+
 [[18-november-2026]]
 == 18 noviembre 2026
 
@@ -84,13 +103,6 @@ Con la autenticación híbrida de usuarios, estos se crean en AD local y se sinc
 Esta función está disponible como versión preliminar pública. La configuración solo es compatible a través de la CLI de ONTAP. La integración con NetApp Console aún no está disponible.
 
 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-azure-entra-id-smb-auth.html["Configurar la autenticación de Microsoft Entra ID para SMB"^]
-
-
-
-[[16-november-2026]]
-== 16 noviembre 2026
-
-Directiva sin resolver en <stdin> - include::_whatsnew/2026-11-16.adoc[]
 
 
 
