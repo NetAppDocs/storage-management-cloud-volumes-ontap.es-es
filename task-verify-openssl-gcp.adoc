@@ -4,7 +4,7 @@ permalink: task-verify-openssl-gcp.html
 keywords: Google Cloud, image, VHD, signature verification, encryption, sha256, ONTAP, Cloud Volumes ONTAP,OpenSSL, 
 summary: Verifique el archivo disk.raw descargado de Google Cloud con el contenido del archivo de resumen mediante OpenSSL. 
 ---
-= Verifique el archivo disk.raw de la imagen de Google Cloud para Cloud Volumes ONTAP mediante OpenSSL
+= Verifica las imágenes de Google Cloud para Cloud Volumes ONTAP con OpenSSL
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

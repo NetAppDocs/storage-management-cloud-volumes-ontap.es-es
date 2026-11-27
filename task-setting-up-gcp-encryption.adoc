@@ -4,7 +4,7 @@ permalink: task-setting-up-gcp-encryption.html
 keywords: encryption, gcp, encryption key, permissions, customer-managed, gcpencryption 
 summary: Si bien Google Cloud Storage siempre cifra sus datos antes de escribirlos en el disco, puede usar las API de la consola para crear un sistema Cloud Volumes ONTAP que use claves de cifrado administradas por el cliente.  Se trata de claves que usted genera y administra en GCP mediante el Servicio de administración de claves en la nube. 
 ---
-= Uso de claves de cifrado administradas por el cliente con Cloud Volumes ONTAP
+= Utiliza claves de cifrado gestionadas por el cliente con Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

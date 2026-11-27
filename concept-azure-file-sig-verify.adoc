@@ -4,7 +4,7 @@ permalink: concept-azure-file-sig-verify.html
 keywords: Azure, image, VHD, file signature verification, encryption, sha256, ONTAP, Cloud Volumes, CLI, 
 summary: Comprender cómo verificar una firma de archivo VHD exportado a través de la herramienta de archivo de resumen de imagen de Cloud Volumes ONTAP . 
 ---
-= Verificación de la firma de imágenes de Azure Marketplace para Cloud Volumes ONTAP
+= Verificación de la firma de la imagen de Azure marketplace para Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

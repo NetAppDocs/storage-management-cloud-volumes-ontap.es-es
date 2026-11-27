@@ -4,7 +4,7 @@ permalink: task-encrypting-volumes.html
 keywords: encrypt, encryption, data, volumes, netapp volume encryption, volume encryption, nve, key managers, kmip, key management servers, license, ssl certificates, nae, netapp aggregate encryption 
 summary: 'Cloud Volumes ONTAP admite NetApp Volume Encryption (NVE) y NetApp Aggregate Encryption (NAE) con un administrador de claves externo.  NVE y NAE están habilitados de forma predeterminada si configura un administrador de claves externo.' 
 ---
-= Cifre volúmenes en Cloud Volumes ONTAP con soluciones de cifrado de NetApp
+= Cifra los volúmenes de Cloud Volumes ONTAP con el cifrado de NetApp
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

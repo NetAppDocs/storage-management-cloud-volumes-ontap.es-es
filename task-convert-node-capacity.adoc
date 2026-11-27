@@ -4,7 +4,7 @@ permalink: task-convert-node-capacity.html
 keywords: license conversion, convert node-based to capacity based, by-node to by-capacity, license conversion for node based, BlueXP, Console 
 summary: 'Una vez finalizada la disponibilidad (EOA) de sus licencias basadas en nodos, debe realizar la transición a una licencia basada en capacidad mediante la herramienta de conversión de licencias.' 
 ---
-= Convertir una licencia basada en nodos de Cloud Volumes ONTAP a una licencia basada en capacidad
+= Convertir las licencias de Cloud Volumes ONTAP basadas en nodos a licencias basadas en capacidad
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

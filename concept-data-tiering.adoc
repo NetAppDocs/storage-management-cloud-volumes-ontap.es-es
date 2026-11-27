@@ -4,7 +4,7 @@ permalink: concept-data-tiering.html
 keywords: storage tiering, tier, tiering, data tiering, s3, s3 tiering, capacity, performance, s3 endpoint, fabric pool, fabricpool, s3 bucket, requirement, vpc endpoint, policy, policies, tiering policies, auto, snapshot only, backup, none, cooling period, volume tiering policies, blob, standard, infrequent access, hot, cool, tiering level, storage tier, storage class 
 summary: Reduzca sus costos de almacenamiento al habilitar la clasificación automatizada de datos fríos en almacenamiento de objetos de bajo costo. 
 ---
-= Obtenga información sobre la organización en niveles de datos con Cloud Volumes ONTAP en AWS, Azure o Google Cloud
+= Descubre cómo funciona la organización de datos por niveles con Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

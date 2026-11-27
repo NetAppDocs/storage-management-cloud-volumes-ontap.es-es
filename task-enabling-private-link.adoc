@@ -4,7 +4,7 @@ permalink: task-enabling-private-link.html
 keywords: azure private link, private link connection, private link to storage, service endpoints, enable service endpoint, disable private link 
 summary: Cloud Volumes ONTAP utiliza un vínculo privado de Azure para las conexiones a sus cuentas de almacenamiento asociadas.  Si es necesario, puede deshabilitar Azure Private Links y usar puntos de conexión de servicio en su lugar. 
 ---
-= Utilice un enlace privado de Azure o puntos de conexión de servicio para sistemas Cloud Volumes ONTAP
+= Utiliza Azure Private Link o los puntos de conexión de servicio con Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

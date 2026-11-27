@@ -236,7 +236,6 @@
   <block id="7d831c8a95d6f1d0ec777a6a3624c915" category="paragraph">Si el sistema Cloud Volumes ONTAP de destino admite Elastic Volumes, se colocará un volumen de destino en un agregado que tenga Elastic Volumes habilitado (siempre que elija un disco gp3 o io1).</block>
   <block id="40f78d193b858589ad7df4dd4ce61ad6" category="inline-link">Aprenda a configurar la replicación de datos</block>
   <block id="335f4b4c3f32d7fd5ea619fa6dbe4204" category="summary">Comprender cómo verificar una firma de archivo VHD exportado a través de la herramienta de archivo de resumen de imagen de Cloud Volumes ONTAP .</block>
-  <block id="367721c6da74417e71470676fd55bfec" category="doc">Verificación de la firma de imágenes de Azure Marketplace para Cloud Volumes ONTAP</block>
   <block id="58b845122330da91119b6688c036350d" category="paragraph">El proceso de verificación de imágenes de Azure genera un archivo de resumen a partir del archivo VHD quitando 1 MB al principio y 512 bytes al final, y luego aplicando una función hash.  Para que coincida con el procedimiento de firma, se utiliza _sha256_ para el hash.</block>
   <block id="f98e4b86cca760be2447f72ea72c4f88" category="section-title">Resumen del flujo de trabajo de verificación de firmas de archivos</block>
   <block id="9454f651ecd65349c0f152b92965f048" category="paragraph">A continuación se presenta una descripción general del proceso de flujo de trabajo de verificación de firma de archivo.</block>
@@ -351,7 +350,6 @@
   <block id="394af58b8754c06314d43b854dc5006f" category="inline-link">estas preguntas frecuentes</block>
   <block id="9c89822027b6c9736a75d3187c897d4d" category="admonition">A partir del 3 de diciembre de 2021, NetApp cambió a una nueva metodología de registro de credenciales para cuentas NSS. Para más información, consulte <block ref="e276cbae6a7bedd32258cb1ce27fb2ac" category="inline-link-rx"></block> .  Si su cuenta NSS utiliza el antiguo conjunto de credenciales, deberá actualizar la cuenta con las nuevas credenciales.</block>
   <block id="dfd4955ec9706a8b05865bd0aa3ab14f" category="summary">Reduzca sus costos de almacenamiento al habilitar la clasificación automatizada de datos fríos en almacenamiento de objetos de bajo costo.</block>
-  <block id="84fbe7f88bb3a63bec3ffcbda024a860" category="doc">Obtenga información sobre la organización en niveles de datos con Cloud Volumes ONTAP en AWS, Azure o Google Cloud</block>
   <block id="c1b0fccfdff9ac3307a1dde73fefce36" category="paragraph">Reduzca sus costos de almacenamiento al habilitar la clasificación automatizada de datos inactivos en almacenamiento de objetos de bajo costo.  Los datos activos permanecen en discos duros o unidades SSD de alto rendimiento, mientras que los datos inactivos se almacenan en un almacenamiento de objetos de bajo costo.  Esto le permite recuperar espacio en su almacenamiento principal y reducir el almacenamiento secundario.</block>
   <block id="4a399275f88e7ce2505e96b9b7f521b9" category="inline-image-macro">Esta es una imagen conceptual que muestra datos activos que van al almacenamiento EBS y datos inactivos que van al almacenamiento S3.</block>
   <block id="3d3b4afad1ee8976c0e2861a36e95c05" category="paragraph"><block ref="3d3b4afad1ee8976c0e2861a36e95c05" category="inline-image-macro-rx" type="image"></block></block>
@@ -460,7 +458,6 @@
   <block id="6cf1e7fdb6b5707c27a7b71fe6c8c463" category="paragraph">Omita la selección de configuraciones de eficiencia de almacenamiento al crear un volumen desde la NetApp Console, o cree un volumen y luego<block ref="41233aab48d70287f1bbc60d78ce6eab" category="inline-link-rx"></block> .</block>
   <block id="444f10b28a63ab25d9664d0647602d07" category="list-text">El recalentamiento de la caché después de un reinicio no es compatible con Cloud Volumes ONTAP.</block>
   <block id="01277cd6d5e8d9a803f07b849cedae4b" category="summary">Verificar los archivos de firmas de imágenes de Google Cloud.</block>
-  <block id="25706862d682c182f521566815ee29c5" category="doc">Descubra cómo se verifica la imagen de Google Cloud en Cloud Volumes ONTAP</block>
   <block id="248cdc66c441a6612309f6e2ce80a63c" category="inline-link">Sistema Nacional de Seguridad</block>
   <block id="2a57c4c48ac4fed7319e97ba358228fe" category="paragraph">La verificación de imágenes de Google Cloud cumple con los requisitos de seguridad mejorados de NetApp .  Se han realizado cambios en el script que genera las imágenes para firmar la imagen a lo largo del camino utilizando claves privadas generadas específicamente para esta tarea.  Puede verificar la integridad de la imagen de Google Cloud mediante el resumen firmado y el certificado público de Google Cloud, que se pueden descargar a través de<block ref="4af4717946461f54169780875a3b5a98" category="inline-link-rx"></block> para un lanzamiento específico.</block>
   <block id="5745e537e1e3a11e00e50f67820a46a1" category="admonition">La verificación de imágenes de Google Cloud es compatible con el software Cloud Volumes ONTAP versión 9.13.0 o superior.</block>
@@ -1195,7 +1192,6 @@
   <block id="9c6c0a63729c2c1bc8388b9ccd4e4155" category="inline-link-macro">Obtenga más información sobre la recuperación ante desastres de SVM</block>
   <block id="5dc0415d3b98038c9ac4667c27633958" category="paragraph"><block ref="9ef9838740c8c73e2e54c1615ffa6adb" category="inline-link-macro-rx"></block> .</block>
   <block id="04e85b8818646c50c9da467d9aca4c77" category="summary">La NetApp Console maneja la configuración de componentes de red para Cloud Volumes ONTAP, como direcciones IP, máscaras de red y rutas.  Debe asegurarse de que el acceso a Internet saliente esté disponible, que haya suficientes direcciones IP privadas disponibles, que existan las conexiones correctas y más.</block>
-  <block id="bdb9f0bd802608490113cecb46963491" category="doc">Configurar la red de AWS para Cloud Volumes ONTAP</block>
   <block id="a1a264e616e24563d4b8f8b5795ea403" category="section-title">Requisitos generales</block>
   <block id="48a88a6a697e4dc4a6da4cec716d1400" category="paragraph">Asegúrese de haber cumplido los siguientes requisitos en AWS.</block>
   <block id="5908bdfb58aef23bebf7df36d49b9dfb" category="section-title">Acceso a Internet saliente para nodos de Cloud Volumes ONTAP</block>
@@ -1736,7 +1732,6 @@
   <block id="0de55206c94834c678768dfaf359fb98" category="list-text">9.5 P6</block>
   <block id="556696d309aaf81ce29c6a76f8f8a503" category="list-text">par HA</block>
   <block id="1b636e5dd7d104ae9efd572a823a9227" category="summary">Al elegir bloquear su entorno de Google con controles de servicio de VPC, debe comprender cómo interactúan NetApp Console y Cloud Volumes ONTAP con las API de Google, así como también cómo configurar su parámetro de servicio para implementar Cloud Volumes ONTAP.</block>
-  <block id="03b6a8927e57dee9e13ce3e743433f8c" category="doc">Configurar controles de servicio de VPC para implementar Cloud Volumes ONTAP en Google Cloud</block>
   <block id="a7b34a1b61cc62dbb7e5736e41d0dbca" category="paragraph">Al elegir bloquear su entorno de Google Cloud con controles de servicio de VPC, debe comprender cómo interactúan NetApp Console y Cloud Volumes ONTAP con las API de Google Cloud, así como también cómo configurar su perímetro de servicio para implementar Console y Cloud Volumes ONTAP.</block>
   <block id="51864fc98a7ac79ddec9d933162b734b" category="inline-link">Obtenga más información sobre los controles de servicio de Google Cloud VPC</block>
   <block id="1ea7fcd26fa8ab32a75247310351f611" category="paragraph">Los controles de servicio de VPC le permiten controlar el acceso a los servicios administrados por Google fuera de un perímetro confiable, bloquear el acceso a datos desde ubicaciones no confiables y mitigar los riesgos de transferencia de datos no autorizada.<block ref="a3874a083385bdd3c92e9cffcd9eea61" category="inline-link-rx"></block> .</block>
@@ -1758,7 +1753,6 @@
   <block id="31650362bb5570c134790bda1b06b52f" category="section-title">Reglas de salida</block>
   <block id="e2ce7d2096788db9d57f4e33f9d09c47" category="admonition">El número de proyecto descrito anteriormente es el proyecto _netapp-cloudmanager_ utilizado por NetApp para almacenar imágenes para el agente de consola y para Cloud Volumes ONTAP.</block>
   <block id="e77931c1eab4b02e332e8adcfabae636" category="summary">Puede crear copias instantáneas a prueba de manipulaciones de archivos de escritura única y lectura múltiple (WORM) en un sistema Cloud Volumes ONTAP y conservar las instantáneas sin modificaciones durante un período de retención específico.</block>
-  <block id="d22f5ca5f04b85906e5c03f0a8f0354d" category="doc">Cree copias instantáneas a prueba de manipulaciones de archivos WORM en Cloud Volumes ONTAP</block>
   <block id="6e6590dbc5a26f05df18072791d9b8ef" category="paragraph">Puede crear copias instantáneas a prueba de manipulaciones de archivos de una sola escritura y múltiples lecturas (WORM) en un sistema Cloud Volumes ONTAP y conservar las instantáneas sin modificaciones durante un período de retención específico.  Esta funcionalidad está impulsada por la tecnología SnapLock y proporciona una capa adicional de protección y cumplimiento de datos.</block>
   <block id="135b308ed83c53f1516b7c754566d1c4" category="paragraph-title">Antes de empezar</block>
   <block id="7301ea4031b8cc11bedbfe33aa4223f7" category="inline-link">Documentación de ONTAP : Configurar SnapLock</block>
@@ -1770,7 +1764,6 @@
   <block id="2e936d789afa6c8e13ad633d0aa9fc21" category="list-text">Puede modificar el período de retención si es necesario editar estas instantáneas.  Para obtener más información, consulte la<block ref="ae33c2fccf15e81f09562d7040255f90" category="inline-link-rx"></block> .</block>
   <block id="1e130656f520fa6c2ea0d619d4efcc6b" category="admonition">Si bien una copia Snapshot está protegida por un período de retención específico, el administrador del clúster puede eliminar el volumen de origen, ya que el almacenamiento WORM en Cloud Volumes ONTAP funciona bajo un modelo de "administrador de almacenamiento confiable".  Además, un administrador de nube confiable puede eliminar los datos WORM operando en los recursos de almacenamiento en la nube.</block>
   <block id="5ac123f6eee32c0fe88eeab92338a1a4" category="summary">Un volumen FlexCache es un volumen de almacenamiento que almacena en caché datos de lectura NFS desde un volumen de origen o fuente.  Las lecturas posteriores de los datos almacenados en caché dan como resultado un acceso más rápido a esos datos.</block>
-  <block id="816ad715f74514ea0e194c106b673bf0" category="doc">Acelere el acceso a los datos con volúmenes FlexCache en un sistema Cloud Volumes ONTAP</block>
   <block id="4255b526fdaa2217071759cd5d05e981" category="paragraph">Un volumen FlexCache es un volumen de almacenamiento que almacena en caché datos de lectura SMB y NFS desde un volumen de origen (o fuente).  Las lecturas posteriores de los datos almacenados en caché dan como resultado un acceso más rápido a esos datos.</block>
   <block id="90c624683582774042156c98858d14dc" category="paragraph">Puede utilizar volúmenes FlexCache para acelerar el acceso a los datos o para descargar el tráfico de volúmenes con mucho acceso.  Los volúmenes FlexCache ayudan a mejorar el rendimiento, especialmente cuando los clientes necesitan acceder a los mismos datos repetidamente, porque los datos se pueden servir directamente sin tener que acceder al volumen de origen.  Los volúmenes FlexCache funcionan bien para cargas de trabajo del sistema que requieren una lectura intensiva.</block>
   <block id="06156010b52bde259c58b15866491a02" category="paragraph">También puede utilizar la CLI de ONTAP o el Administrador del sistema de ONTAP para crear y administrar volúmenes FlexCache :</block>
@@ -2079,7 +2072,6 @@
   <block id="cde648cfec6a9f1a0f5bbf7f5083336a" category="inline-image-macro">Una captura de pantalla que muestra el menú disponible en el sistema que contiene la acción Establecer contraseña.</block>
   <block id="d1c167c796401c671e613bfcd1fbf5bb" category="paragraph"><block ref="d1c167c796401c671e613bfcd1fbf5bb" category="inline-image-macro-rx" type="image"></block></block>
   <block id="4760896a3351a42c072a61eb664108e5" category="summary">Puede modificar las tablas de rutas de AWS que incluyen rutas a las direcciones IP flotantes para un par de alta disponibilidad implementado en varias zonas de disponibilidad de AWS.  Puede hacer esto si los nuevos clientes NFS o CIFS necesitan acceder a un par HA en AWS.</block>
-  <block id="82bd762491ef3ae271a0ea595966e322" category="doc">Modificar tablas de rutas para pares de alta Cloud Volumes ONTAP en varias AZ de AWS</block>
   <block id="89cac051c93d21ebf3a23db9a240bbd1" category="paragraph">Puede modificar las tablas de rutas de AWS que incluyen rutas a las direcciones IP flotantes para un par de alta disponibilidad implementado en varias zonas de disponibilidad (AZ) de AWS.  Puede hacer esto si los nuevos clientes NFS o CIFS necesitan acceder a un par HA en AWS.</block>
   <block id="f683ba2cef6e0a0394df839a0cab354d" category="paragraph">La NetApp Console envía una solicitud de AWS para modificar las tablas de ruta.</block>
   <block id="c8448275713faf6fe02a71468ed251d8" category="summary">El sistema de gestión de eventos recopila y muestra información sobre los eventos que ocurren en los sistemas ONTAP .  Para recibir notificaciones de eventos, puede establecer destinos y rutas de eventos para una gravedad de evento particular.</block>
@@ -2088,8 +2080,6 @@
   <block id="abf596ebbf2c64b882e111278a49b1e5" category="inline-link">Documentación de ONTAP : Descripción general de la configuración de EMS</block>
   <block id="f0bf9f15eadaf8491da2934af661a352" category="paragraph">Puede configurar EMS mediante la CLI.  Para obtener instrucciones, consulte la<block ref="f10f254becd5d3115751852411e7271e" category="inline-link-rx"></block> .</block>
   <block id="4803d974c37e8a3895fbff420f579823" category="summary">Cloud Volumes ONTAP utiliza un vínculo privado de Azure para las conexiones a sus cuentas de almacenamiento asociadas.  Si es necesario, puede deshabilitar Azure Private Links y usar puntos de conexión de servicio en su lugar.</block>
-  <block id="ce61224c44993a5d74a14a814d63a141" category="doc">Configurar la creación de grupos de ubicación para pares de alta disponibilidad de Cloud Volumes ONTAP en zonas de disponibilidad únicas de AWS</block>
-  <block id="40e4e6d3852024f0e6a0da75b4eb51d7" category="paragraph">Las implementaciones de alta disponibilidad (HA) de Cloud Volumes ONTAP en la zona de disponibilidad única (AZ) de AWS pueden fallar y revertirse si falla la creación del grupo de ubicación.  La creación del grupo de ubicación también falla y la implementación se revierte si el nodo de Cloud Volumes ONTAP y la instancia del mediador no están disponibles.  Para evitar esto, puede modificar la configuración para permitir que la implementación finalice incluso si falla la creación del grupo de ubicación.</block>
   <block id="d184531e79cb1894504e475c084ea277" category="paragraph">Al omitir el proceso de reversión, el proceso de implementación de Cloud Volumes ONTAP se completa correctamente y le notifica que la creación del grupo de ubicación está incompleta.</block>
   <block id="4428c2751564925c131f0738abf616d4" category="list-text">Utilice SSH para conectarse al host del agente de la NetApp Console e iniciar sesión.</block>
   <block id="686735252f557ef703d19ff54b0dfe6f" category="list-text">Navegar a<block ref="678ffe0122c1675f1a5ee93c014ea09c" prefix=" " category="inline-code"></block> .</block>
@@ -2644,7 +2634,6 @@
   <block id="de8cf25f68f35d1a6c91688973a7593e" category="list-text">*Comunicación segura con almacenamiento y WORM*: elija si desea habilitar una conexión HTTPS a las cuentas de almacenamiento de Azure y activar el almacenamiento de escritura única, lectura múltiple (WORM), si lo desea.</block>
   <block id="0ec7765f187d305178d2d75bad995495" category="paragraph">La conexión HTTPS es de un par de Cloud Volumes ONTAP 9.7 HA a cuentas de almacenamiento de blobs en páginas de Azure.  Tenga en cuenta que habilitar esta opción puede afectar el rendimiento de escritura.  No puedes cambiar la configuración después de crear el sistema.</block>
   <block id="15cbb1f16ecbbcee7df3dcd252b9d2ef" category="paragraph">No se puede habilitar WORM si se habilitó la clasificación de datos.</block>
-  <block id="815c7816169ce0181021470fc851ad75" category="doc">Utilice un enlace privado de Azure o puntos de conexión de servicio para sistemas Cloud Volumes ONTAP</block>
   <block id="2b1c9102679901ba714fbfa4b28c648e" category="paragraph">De forma predeterminada, la NetApp Console habilita un vínculo privado de Azure para las conexiones entre Cloud Volumes ONTAP y sus cuentas de almacenamiento asociadas.  Un vínculo privado de Azure protege las conexiones entre puntos finales en Azure y proporciona beneficios de rendimiento.</block>
   <block id="c9a73222b35c741b31b116efb4cefa73" category="paragraph">Si es necesario, puede configurar Cloud Volumes ONTAP para usar puntos de conexión de servicio en lugar de un Azure Private Link.</block>
   <block id="9cf2167303974f50e4d2fe6433413949" category="paragraph">Con cualquiera de las configuraciones, la consola siempre limita el acceso a la red para las conexiones entre Cloud Volumes ONTAP y las cuentas de almacenamiento.  El acceso a la red está limitado a la red virtual donde está implementado Cloud Volumes ONTAP y a la red virtual donde está implementado el agente de la consola.</block>
@@ -2694,12 +2683,10 @@
   <block id="fccc9b1aa20f1188588a2827e62fa40a" category="list-text">Navegue al siguiente directorio: /opt/application/netapp/cloudmanager/docker_occm/data</block>
   <block id="fa7b604cc90feece6d71e8400213710f" category="list-text">Edite app.conf agregando el siguiente parámetro y valor:</block>
   <block id="d8fe61fe121132ae71b6616d52f15f56" category="summary">Cloud Volumes ONTAP admite NetApp Volume Encryption (NVE) y NetApp Aggregate Encryption (NAE) con un administrador de claves externo.  NVE y NAE están habilitados de forma predeterminada si configura un administrador de claves externo.</block>
-  <block id="3f8a964f1b4371b109b271e17740eb42" category="doc">Cifre volúmenes en Cloud Volumes ONTAP con soluciones de cifrado de NetApp</block>
   <block id="9472acffdb6a585b24d4317169bbc868" category="inline-link-macro">Obtenga más información sobre estas soluciones de cifrado</block>
   <block id="401a8aaa330fe64d45395192c047e1ed" category="paragraph">Cloud Volumes ONTAP admite NetApp Volume Encryption (NVE) y NetApp Aggregate Encryption (NAE).  NVE y NAE son soluciones basadas en software que permiten el cifrado de datos en reposo de volúmenes conforme a FIPS 140-2. <block ref="d36456219fc3d98cd4133816e30fd33f" category="inline-link-macro-rx"></block> .</block>
   <block id="154811f59111df605f6aebc9999a1135" category="paragraph">Tanto NVE como NAE son compatibles con un administrador de claves externo.</block>
   <block id="80e0ce0662b2846621d1355a00843d7d" category="summary">Verifique la firma de un archivo VHD exportado a través de la herramienta de archivo de resumen de imagen de Cloud Volumes ONTAP en Linux</block>
-  <block id="7e2f4ea87cd4ef2400c67d3a6b35c0e4" category="doc">Verificar la firma de la imagen de Azure Marketplace para Cloud Volumes ONTAP en Linux</block>
   <block id="11e81e6e3ef9958c0f8028f9c79e5dbe" category="paragraph">La verificación de la firma de un archivo VHD exportado en Linux incluye validar la cadena de confianza, editar el archivo y verificar la firma.</block>
   <block id="6339f94a77b583074840fe198737cc13" category="list-text">Descargue el archivo de imagen de Azure desde<block ref="3725c06f412bedb14ffd610de312875d" category="inline-link-rx"></block> y extraiga el archivo de resumen (.sig), el archivo de certificado de clave pública (.pem) y el archivo de certificado de cadena (.pem).</block>
   <block id="1c70ba48a8faaae47a72ab185f6f3572" category="list-text">Verificar la cadena de confianza.</block>
@@ -2708,7 +2695,6 @@
   <block id="b40380aca2b7f94b6fd1739f23b3c19b" category="paragraph">El símbolo del sistema muestra mensajes que indican el éxito o el fracaso según la verificación.</block>
   <block id="7c00abf63371811634839eb405ec4038" category="list-text">Limpiar el espacio de trabajo.</block>
   <block id="a821b3210026c1d21c89671c2d45b1a4" category="summary">Verifique la firma de un archivo VHD exportado a través de la herramienta de resumen de imágenes de Cloud Volumes ONTAP en macOS</block>
-  <block id="a7cfd7b86c7190536d50b4749e7aadf1" category="doc">Verificar la firma de la imagen de Azure Marketplace para Cloud Volumes ONTAP en macOS</block>
   <block id="15b1d6274a4b31b0d3be9a3bcbe74b84" category="list-text">Elimine 1 MB (1.048.576 bytes) al principio y 512 bytes al final del archivo VHD.  Al utilizar<block ref="7aea2552dfe7eb84b9443b6fc9ba6e01" prefix=" " category="inline-code"></block> , el<block ref="2040875c59e5bf4043fe4cfb86322cb2" prefix=" " category="inline-code"></block> La opción genera bytes a partir del byte K del archivo.  Por lo tanto, pasa 1048577 a<block ref="f7803ce2a90e2cf20bc01f7ab2c60c5c" prefix=" " category="inline-code"></block> .  Tenga en cuenta que en macOS, el comando tail puede tardar unos diez minutos en completarse.</block>
   <block id="965eb67c5c4b0c477e47cea94faa6e75" category="list-text">Utilice OpenSSL para extraer la clave pública del certificado y verificar el archivo eliminado (sign.tmp) con el archivo de firma y la clave pública.  El símbolo del sistema muestra mensajes que indican el éxito o el fracaso según la verificación.</block>
   <block id="1ee6f28ca24808cbfb56feaccf1c3e53" category="summary">Convierte una imagen exportada al formato disk.raw a través de la línea de comandos de Google Cloud.</block>
@@ -3278,7 +3264,6 @@
   <block id="1dc9045fa2256d31acd9a9e96f728946" category="paragraph">Si elige Alto, deberá leer la declaración "Entiendo..." y confirmar marcando la casilla.</block>
   <block id="8ffbbcac612c8285be31d80ec1c1454d" category="admonition">La opción de velocidad de escritura *Alta* es compatible con pares Cloud Volumes ONTAP HA en Google Cloud a partir de la versión 9.13.0.</block>
   <block id="619dc876da25600cdf36ffbec25d908e" category="summary">Cloud Volumes ONTAP admite movimientos de grupos de recursos de Azure, pero el flujo de trabajo se realiza únicamente en la consola de Azure.</block>
-  <block id="47b81d0548595de2006c8db7b6c6d963" category="doc">Mover un grupo de recursos de Azure para Cloud Volumes ONTAP en la consola de Azure</block>
   <block id="c4b4f491c7eac4a25ca0d25227c44e27" category="paragraph">Puede mover un sistema Cloud Volumes ONTAP de un grupo de recursos a otro en Azure dentro de la misma suscripción de Azure.  No se admite mover grupos de recursos entre diferentes suscripciones de Azure.</block>
   <block id="fa9b2b347a5943867b375a9cefa50099" category="inline-link-macro">Eliminación de sistemas Cloud Volumes ONTAP</block>
   <block id="2432571dc15a8d67f6eec5f65d85e73f" category="list-text">Ejecute el movimiento del grupo de recursos en la consola de Azure.</block>
@@ -3455,7 +3440,6 @@
   <block id="0c24475ef585478c403b399a4afc227c" category="cell">Dirección IP flotante para datos en el nodo 2</block>
   <block id="7d7ca8f39ddaf09ca365d0d1f9421649" category="cell">Tablas de rutas para direcciones IP flotantes</block>
   <block id="040992520398fff1b71c0e0bab8dab8a" category="summary">Los ataques de ransomware pueden costarle a una empresa tiempo, recursos y reputación. La consola le permite implementar la solución NetApp para ransomware, que proporciona herramientas efectivas para visibilidad, detección y remediación.</block>
-  <block id="a594296c21b04d237d645fb5ddbfd992" category="doc">Habilite las soluciones de protección contra ransomware de NetApp para Cloud Volumes ONTAP</block>
   <block id="7a6634ed7905d41d5f94593d96c40240" category="paragraph">Los ataques de ransomware pueden costarle a una empresa tiempo, recursos y reputación.  La NetApp Console le permite implementar dos soluciones de NetApp contra ransomware: protección contra extensiones de archivos de ransomware comunes y protección autónoma contra ransomware (ARP).  Estas soluciones proporcionan herramientas eficaces para la visibilidad, la detección y la remediación.</block>
   <block id="78cc5cdbd5abab66548d6b3a595b1c6c" category="section-title">Protección contra extensiones de archivos de ransomware comunes</block>
   <block id="cb868822d50ad53b1196727ed1c8c04c" category="paragraph">Disponible en la consola, la configuración de protección contra ransomware le permite utilizar la funcionalidad ONTAP FPolicy para protegerse contra los tipos de extensiones de archivos de ransomware más comunes.</block>
@@ -3736,7 +3720,6 @@
   <block id="35d23de0f37782d307786bb80fa04ca3" category="paragraph">El contrato está disponible como una oferta _privada_ en Google Cloud Marketplace.</block>
   <block id="3589df8ffdf1087d97717cb81ad91c82" category="paragraph">Después de que NetApp comparta contigo la oferta privada, podrás seleccionar el plan anual cuando te suscribas desde Google Cloud Marketplace durante la creación del sistema.</block>
   <block id="818de76c16440469d9944b1d2c07ba57" category="summary">Si bien Google Cloud Storage siempre cifra sus datos antes de escribirlos en el disco, puede usar las API de la consola para crear un sistema Cloud Volumes ONTAP que use claves de cifrado administradas por el cliente.  Se trata de claves que usted genera y administra en GCP mediante el Servicio de administración de claves en la nube.</block>
-  <block id="d9483fef78159e6b7c5c069f6308ec9e" category="doc">Uso de claves de cifrado administradas por el cliente con Cloud Volumes ONTAP</block>
   <block id="c76b7315caaa70d158328adc6f2de71a" category="paragraph">Si bien Google Cloud Storage siempre cifra sus datos antes de escribirlos en el disco, puede usar las API para crear un sistema Cloud Volumes ONTAP que utilice _claves de cifrado administradas por el cliente_.  Se trata de claves que usted genera y administra en GCP mediante el Servicio de administración de claves en la nube.</block>
   <block id="a8f2d7f368adf46fb8b80685bfc25d43" category="list-text">Asegúrese de que la cuenta de servicio del agente de consola tenga los permisos correctos en el nivel del proyecto, en el proyecto donde está almacenada la clave.</block>
   <block id="d8691a039deef120e0fc9c805510b54a" category="inline-link">Los permisos de la cuenta de servicio por defecto</block>
@@ -3851,7 +3834,6 @@
   <block id="b14d512a3c64fb5df16f6721b0603c63" category="paragraph">Al utilizar esta opción se le solicitará que inicie sesión nuevamente. Tenga en cuenta que el token de estas cuentas caduca después de 90 días. Se publicará una notificación para avisarle de esto.</block>
   <block id="29e5950813e59366056c85a091ad2206" category="summary">Al especificar un servidor NTP se sincroniza la hora entre los sistemas de su red, lo que puede ayudar a prevenir problemas debido a diferencias horarias.</block>
   <block id="b6f2459d07813a329f10d1f5ef7babc2" category="summary">Puede reducir los costos de almacenamiento de Cloud Volumes ONTAP al combinar un nivel de rendimiento SSD o HDD para datos activos con un nivel de capacidad de almacenamiento de objetos para datos inactivos.  La clasificación de datos está impulsada por la tecnología FabricPool .</block>
-  <block id="dc856ecc0acf613e6f450c313f378cfd" category="doc">Transfiera los datos inactivos de Cloud Volumes ONTAP a un almacenamiento de objetos de bajo costo</block>
   <block id="caf4154dd66e202bf9f092a3b5b9f070" category="paragraph">Puede reducir los costos de almacenamiento de Cloud Volumes ONTAP al combinar un nivel de rendimiento SSD o HDD para datos activos con un nivel de capacidad de almacenamiento de objetos para datos inactivos.  La clasificación de datos está impulsada por la tecnología FabricPool .  Para obtener una descripción general de alto nivel, consulte<block ref="69d3706831f999336fb27703356dae22" category="inline-link-macro-rx"></block> .</block>
   <block id="10647b0244486006c8ce3cf5b113d377" category="paragraph">Para configurar la clasificación de datos, debe hacer lo siguiente:</block>
   <block id="d39421b26d8f96d6b63ba8583d57f734" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block>Elija una configuración compatible</block>
@@ -4102,7 +4084,6 @@
   <block id="3e454df771adc9ead6632eefa975b41b" category="paragraph"><block ref="06a7153e7f90941a4abd483a38e2283b" prefix="" category="inline-code"></block></block>
   <block id="4d947fe0b5c4693f487f4fd1a4295c99" category="paragraph">He aquí un ejemplo:</block>
   <block id="44579e142f1f753a153dbb19dac8125c" category="summary">Verifique el archivo disk.raw descargado de Google Cloud con el contenido del archivo de resumen mediante OpenSSL.</block>
-  <block id="bd915a4eab5328d0dbd80804cc09ee0a" category="doc">Verifique el archivo disk.raw de la imagen de Google Cloud para Cloud Volumes ONTAP mediante OpenSSL</block>
   <block id="9790936d7b09c3cf187b770347ee60d1" category="paragraph">Puede verificar el archivo disk.raw descargado de Google Cloud con el contenido del archivo de resumen disponible a través de<block ref="4af4717946461f54169780875a3b5a98" category="inline-link-rx"></block> utilizando OpenSSL.</block>
   <block id="d8272d492d8b39dd1ed365f53be37911" category="admonition">Los comandos OpenSSL para validar la imagen son compatibles con máquinas Linux, macOS y Windows.</block>
   <block id="c275ec11ecf674a6672183664681e98f" category="list-text">Verificar el certificado usando OpenSSL.</block>
@@ -4925,7 +4906,6 @@
   <block id="7dcf169bce66df3174a7d8b5c540d3f6" category="list-text"><block ref="7dcf169bce66df3174a7d8b5c540d3f6" category="inline-link-macro-rx"></block></block>
   <block id="174dd97dd1f160583ac76fa482fa6a5e" category="section-title">10 de diciembre de 2025</block>
   <block id="291909ca7f153a0249c5e8ab37e16843" category="sidebar">Administrar el rendimiento de los discos SSD Premium v2 en Azure</block>
-  <block id="0494190504419ddec15209e57cb422e1" category="doc">Cambiar el nivel de rendimiento de los discos SSD Premium en Cloud Volumes ONTAP en Azure</block>
   <block id="953d65863cd6da0e48671f2a30151ae4" category="paragraph">Puede actualizar el nivel de rendimiento de los discos administrados SSD Premium en Cloud Volumes ONTAP en Azure mediante el portal de Azure. Este es un proceso manual que implica cambiar el nivel de disco de cada disco SSD Premium a un nivel de rendimiento superior. Cambiar el nivel de rendimiento de su disco NVRAM puede ayudar a aliviar los cuellos de botella de rendimiento y mejorar la eficiencia de su sistema Cloud Volumes ONTAP al proporcionar mayores IOPS y capacidades de rendimiento.</block>
   <block id="39264f9aea8b7bf4280c732e8f7fcce0" category="list-text">De forma predeterminada, Cloud Volumes ONTAP en Azure implementa discos SSD Premium para NVRAM en el nivel P20. El nivel P20 proporciona un rendimiento equilibrado adecuado para la mayoría de las cargas de trabajo. Sin embargo, si su carga de trabajo exige un mayor rendimiento, puede actualizar el disco NVRAM a un nivel superior, como P30.</block>
   <block id="5984acab069d2008cdff0ddd10ef35a8" category="admonition">Actualmente, puedes actualizar un disco NVRAM del nivel P20 al nivel P30 solo a través del portal de Azure.</block>
@@ -5028,7 +5008,6 @@
   <block id="ee315b90b56cac454504030332e26f7d" category="list-text">*Ubicación y conectividad*: selecciona la región y la zona de Google Cloud para tu sistema, elige una política de cortafuegos y confirma la conectividad de red con Google Cloud storage para la organización de datos por niveles.</block>
   <block id="432f238e2167c79f023d25fc94cf7068" category="list-text">Si desactivas la asignación de niveles de datos, puedes activarla en los agregados posteriores, pero tendrás que apagar el sistema y añadir una cuenta de servicio desde Google Cloud Console.</block>
   <block id="ae02630a597278f3ffd84e28ca4d3fbd" category="admonition">Después de que se complete el proceso de despliegue, no modifiques las configuraciones de Cloud Volumes ONTAP generadas por el sistema en el portal de Google Cloud, como las etiquetas del sistema y las etiquetas establecidas en los recursos de Google Cloud. Cualquier cambio hecho en estas configuraciones puede causar un comportamiento inesperado o pérdida de datos.</block>
-  <block id="b9e5aa43ec2007eccaf097117438e531" category="doc">Convierte las implementaciones existentes de Cloud Volumes ONTAP a Infrastructure Manager</block>
   <block id="fe91a45b95e89e219ea69631edff8521" category="list-text">Artefactos de Terraform, guardados en<block ref="b1042b7d7203a022c297b13679f7d1f8" prefix=" " category="inline-code"></block>.</block>
   <block id="787ab3bb526ace3e3d9f5b857facafbf" category="list-text">Registros de depuración, guardados en el <block ref="abecaca0429ea0c44adcba537eb94f89" prefix=" " category="inline-code"></block> directorio. Necesitas estos registros para solucionar problemas. El <block ref="6ec9e5b046607d57923aee80f990225d" prefix=" " category="inline-code"></block> bucket almacena los registros de Terraform.</block>
   <block id="07f770dff2ab3ed070b0fafe70eae22a" category="paragraph">Los sistemas Cloud Volumes ONTAP que utilizan Infrastructure Manager almacenan datos y registros en buckets de Google Cloud Storage. Es posible que incurras en costes adicionales por estos buckets, pero no edites ni elimines los buckets ni su contenido:</block>
@@ -5608,7 +5587,6 @@
   <block id="0608b2573e22e73db851c766dab1b407" category="list-text"><block ref="0608b2573e22e73db851c766dab1b407" category="inline-link-macro-rx"></block></block>
   <block id="b96fa5adecc8a586628bbb2ddf7d58d7" category="inline-link-macro">Conoce los pares de alta disponibilidad (HA) de Cloud Volumes ONTAP en GCP</block>
   <block id="f3b274b271f89c410c3263d54f5388b1" category="list-text"><block ref="f3b274b271f89c410c3263d54f5388b1" category="inline-link-macro-rx"></block></block>
-  <block id="3b39095deba75ca5cfb3ff4ed9720d63" category="doc">Flash Cache y Cloud Volumes ONTAP</block>
   <block id="acda066727c453f591cee07d837ac2f9" category="list-text"><block ref="acda066727c453f591cee07d837ac2f9" category="inline-link-macro-rx"></block></block>
   <block id="f7c758ab953df7ab0596505fd272634a" category="list-text"><block ref="f7c758ab953df7ab0596505fd272634a" category="inline-link-macro-rx"></block></block>
   <block id="0e7fa6a468d03fe4518b3e9c14209fe1" category="list-text"><block ref="0e7fa6a468d03fe4518b3e9c14209fe1" category="inline-link-macro-rx"></block></block>
@@ -6423,7 +6401,6 @@
   <block id="a90ba97b5d13c19715db9ac621cd4100" category="paragraph">Más información sobre <block ref="4071c9cc0ee41ad60e40847a894de0de" category="inline-link-macro-rx"></block> y <block ref="534bf928908b00c855f51b75d262cee7" category="inline-link-macro-rx"></block>.</block>
   <block id="6742b02b7c8a6d1cd7fe62e6e878022c" category="paragraph">Más información sobre <block ref="8419f112ddacc5ee7c9ee16688060e34" category="inline-link-macro-rx"></block> y <block ref="534bf928908b00c855f51b75d262cee7" category="inline-link-macro-rx"></block>.</block>
   <block id="83275cd8bcf6a8230ae238a9d2e389b8" category="summary">Comprueba que has cumplido todos los requisitos previos para implementar Cloud Volumes ONTAP en AWS.</block>
-  <block id="9e0e4788bfd5a10132309d3dca016968" category="doc">Descripción general de la implementación de Cloud Volumes ONTAP en AWS</block>
   <block id="94d456e201e43656fdfcd847325f792d" category="paragraph">Para implementar Cloud Volumes ONTAP, primero debes conocer los detalles de tu suscripción a AWS y las licencias de Cloud Volumes ONTAP. También debes comprobar que tienes un agente de la consola de NetApp creado para tu cuenta de AWS. Gran parte de la información de este tema debe llevarse a cabo como parte de la configuración de la consola antes incluso de comenzar a implementar Cloud Volumes ONTAP.</block>
   <block id="f3aee30a3a487c746572616e3f53dc9d" category="paragraph">Crear un agente de Console</block>
   <block id="e7682eccbdb3edf9435592e4d7e8b791" category="paragraph">Si aún no tienes un agente de consola, crea uno antes de implementar Cloud Volumes ONTAP. Si implementas en una subred sin acceso a internet, instala manualmente el agente de consola y accede a la consola de NetApp que se ejecuta en ese agente.</block>
@@ -6442,7 +6419,6 @@
   <block id="9afbf91fc5dacff8aee5144e68e0c23c" category="paragraph">Una vez que hayas cumplido todos los requisitos previos, podrás seguir los pasos del asistente para implementar Cloud Volumes ONTAP en AWS.</block>
   <block id="dd80703f7d89793c8c6bcd9eb27c0ffa" category="inline-link-macro">Implementa Cloud Volumes ONTAP usando opciones avanzadas</block>
   <block id="63e3b7b0b8eabb63c1a575019f00025a" category="list-text"><block ref="63e3b7b0b8eabb63c1a575019f00025a" category="inline-link-macro-rx"></block></block>
-  <block id="787cdbaccf6ca660be7dec3786806671" category="doc">Descripción general de la implementación de Cloud Volumes ONTAP en Azure</block>
   <block id="224c5fdd891fa8655debffbdbcb9b90d" category="paragraph">Para implementar Cloud Volumes ONTAP, primero debes conocer los detalles de tu suscripción a Azure y las licencias de Cloud Volumes ONTAP. También debes comprobar que tienes creado un agente de NetApp Console para tu suscripción y organización de Azure. Gran parte de la información de este tema debe realizarse como parte de la configuración de tu Console antes incluso de comenzar a implementar Cloud Volumes ONTAP.</block>
   <block id="a8db22ad28f81f010b6c687df3b23e8f" category="paragraph">Si aún no tienes un agente de Console, créalo antes de implementar Cloud Volumes ONTAP.</block>
   <block id="2196f489a721c0d19335024b7f8b5fc8" category="inline-link">Crear un agente de Console en Azure</block>
@@ -6454,7 +6430,6 @@
   <block id="34f79dfeddc8c0c0cf29bb075dba1e0a" category="paragraph">Una vez que hayas cumplido todos los requisitos previos, podrás seguir los pasos del asistente para implementar Cloud Volumes ONTAP en Azure.</block>
   <block id="6563093287f74a616e9d7ac49b4d6a44" category="paragraph">Consulta:</block>
   <block id="e67c04a7ad4eeda74ceb878c0553eff4" category="list-text"><block ref="e67c04a7ad4eeda74ceb878c0553eff4" category="inline-link-macro-rx"></block></block>
-  <block id="755ff4f3bf37dc77238bd9ce18d2513f" category="doc">Descripción general de la implementación de Cloud Volumes ONTAP en Google Cloud</block>
   <block id="3c0c2050848fa2bd86d68cd9d6bc0637" category="paragraph">Para implementar Cloud Volumes ONTAP, primero necesitas conocer tu suscripción de Google Cloud y las licencias de Cloud Volumes ONTAP. También debes verificar que tienes un agente de NetApp Console creado para tu proyecto y organización de Google Cloud. Gran parte de la información de este tema debe realizarse como parte de la configuración de tu Console antes de empezar siquiera a implementar Cloud Volumes ONTAP.</block>
   <block id="2e725ec0223114fab1b208bfbfddfb67" category="inline-link">Crear un agente de Console en Google Cloud</block>
   <block id="a852172b1ba492725e8bc14ac1f7bdcc" category="paragraph">Consulta la guía de configuración de la consola: <block ref="90ca8477c27b88b3929ef47aa80c1ffc" category="inline-link-rx"></block></block>
@@ -6478,7 +6453,6 @@
   <block id="0375af31d39c4bfde1c980cd053ab2b9" category="doc">Máquinas virtuales de almacenamiento Cloud Volumes ONTAP</block>
   <block id="54448f9a8312c7b08e3e97308160554c" category="paragraph">Una máquina virtual de almacenamiento (SVM) es una máquina virtual que se ejecuta dentro de ONTAP y que proporciona servicios de almacenamiento y datos a tus clientes. Quizá la conozcas como _SVM_ o _vserver_. Cloud Volumes ONTAP está configurado con una máquina virtual de almacenamiento por defecto, pero algunas configuraciones admiten máquinas virtuales de almacenamiento adicionales.</block>
   <block id="3298e455b39f3323fcb1a4a41454ef56" category="doc">Modificar la velocidad de escritura del sistema en Cloud Volumes ONTAP</block>
-  <block id="790a6eeef182c9847c5686e3d7af76cd" category="doc">Segrega el tráfico de SnapMirror en Cloud Volumes ONTAP en Azure</block>
   <block id="22e2a7fe0db4ccace3b93579a7678955" category="paragraph">A partir de Cloud Volumes ONTAP 9.15.1, puedes implementar instancias de máquinas virtuales (VM) en modo HA en zonas de disponibilidad (AZ) únicas en Azure. A diferencia de las implementaciones anteriores sin zonas, Cloud Volumes ONTAP 9.15.1 utiliza Microsoft Virtual Machines Scale Sets en modo de orquestación flexible para implementar todos los recursos, incluidos dominios de fallo independientes dentro de la misma AZ, garantizando una disponibilidad óptima. Este modo de implementación, por defecto, utiliza discos gestionados Premium SSD v2 cuando se cumplen las siguientes condiciones:</block>
   <block id="68367d4408e943b9268a7a6d4314fb0a" category="inline-link">Puesta en marcha de un par de Cloud Volumes ONTAP HA en Azure</block>
   <block id="ba9b674ef918293b2811c2896cb57927" category="inline-link">Descubre cómo habilitar VMOrchestratorZonalMultiFD para zonas de disponibilidad únicas</block>
@@ -7940,7 +7914,6 @@
   <block id="b1c99bd089b17e20a9f2a2707a599854" category="list-text">Envía una<block ref="3e75383a5992a6d15fb81e872e46e256" prefix=" " category="inline-code"></block> solicitud al mismo endpoint, sustituyendo<block ref="1f7f5b0a33cb78cd5f99f2d4a1cd6e29" prefix=" " category="inline-code"></block> por el ID del sistema:</block>
   <block id="ed1f1798cf59d3b7e2dccb773f996a49" category="paragraph">Establece<block ref="a10311459433adf322f2590a4987c423" prefix=" " category="inline-code"></block> en<block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block> el cuerpo de la solicitud:</block>
   <block id="840e012212b7ce51ef9cd5802d3ffc25" category="summary">Activa el cifrado de red del clúster de backend para proteger el tráfico del clúster de Cloud Volumes ONTAP que aún no esté protegido por IPsec de ONTAP.</block>
-  <block id="7999d03bdd5aa474a03ebcf61a2de49d" category="doc">Habilita el cifrado de red del clúster de backend para Cloud Volumes ONTAP en Azure y Google Cloud</block>
   <block id="d6a96ea38aea023cd1fea09197b94126" category="paragraph">ONTAP utiliza Cluster Session Management (CSM) a través de Kernel TLS (kTLS) e IPsec de software para proteger el tráfico en las redes back-end para configuraciones de HA. Cloud Volumes ONTAP 9.19.1 y versiones posteriores amplían esta protección al tráfico del clúster back-end.</block>
   <block id="e0c9d8803c8bdc8ce51e91511d3f16e9" category="admonition">Habilitar el cifrado de la red del clúster podría afectar al rendimiento del clúster. Actúa con precaución y comprueba que tu entorno pueda soportar la sobrecarga adicional antes de habilitar esta función.</block>
   <block id="3a77fed898c3fa02fcbdf21c5d1176c1" category="list-text">Debes tener instalado Cloud Volumes ONTAP 9.19.1 o una versión posterior.</block>
@@ -8332,4 +8305,122 @@
   <block id="b9433802e6e744b5cc84b87da127cf0e" category="paragraph">Ya puedes implementar Cloud Volumes ONTAP 9.12.1 GA y versiones posteriores en las regiones Denmark East (denmarkeast) e India South Central (indiasouthcentral) de Azure. Se admiten los siguientes tipos de implementación:</block>
   <block id="893f7f9c4326ccc9db9efcafead22429" category="list-text">HA en varias zonas de disponibilidad mediante almacenamiento con redundancia por zona (ZRS) - solo para India South Central</block>
   <block id="1d13d5e4cee76a1ac900dd9c56640ddb" category="section-title">24 noviembre 2026</block>
+  <block id="dc7bed598fbe3d18606591caa4d1abc4" category="doc">Verificación de la firma de la imagen de Azure marketplace para Cloud Volumes ONTAP</block>
+  <block id="5cbcc291bf23e6e79bd1867820790148" category="doc">Descubre cómo funciona la organización de datos por niveles con Cloud Volumes ONTAP</block>
+  <block id="0b06c320cdf81e231933ec708a4ed4ae" category="doc">Configuraciones de alta disponibilidad para Cloud Volumes ONTAP</block>
+  <block id="9258380ec052348ddb4ce8ecdc049692" category="doc">Más información sobre Flash Cache en Cloud Volumes ONTAP</block>
+  <block id="640e0ed1f11c7349c2005dbd03d7bcae" category="doc">Descubre cómo Cloud Volumes ONTAP verifica las imágenes de Google Cloud</block>
+  <block id="6b9b9e55102bb13f1ca535f28c0d3a98" category="doc">Avisos legales de Cloud Volumes ONTAP</block>
+  <block id="7da92fb5319676e6d1d3c8fbbff59b3b" category="doc">Requisitos de red de AWS para Cloud Volumes ONTAP</block>
+  <block id="1628ff5433400d560c64c3537e302aad" category="doc">Requisitos de red de Azure para Cloud Volumes ONTAP</block>
+  <block id="dc819f3c1afb8138eba49fd10790d879" category="doc">Configura los controles de servicio de VPC para Cloud Volumes ONTAP en Google Cloud</block>
+  <block id="4ba21d11dbaa80daf3ae9070e72cfea1" category="doc">Crear copias instantáneas a prueba de manipulaciones de archivos WORM en Cloud Volumes ONTAP</block>
+  <block id="042f7911ad8783a575bdf6d78be4b414" category="doc">Acelera el acceso a los datos con volúmenes FlexCache en Cloud Volumes ONTAP</block>
+  <block id="db033a29724d6ae6aafbef1b5082b693" category="doc">Integra Cloud Volumes ONTAP con Microsoft OneLake para IA y analítica</block>
+  <block id="8bc694f2c7783cc66dbff45ddc279c3c" category="doc">Evita las interrupciones por mantenimiento de Azure en los pares de alta disponibilidad (HA) de Cloud Volumes ONTAP</block>
+  <block id="404c3843cb366ee3d07e5f47a5f751bc" category="doc">Modificar las tablas de enrutamiento de AWS para los pares de Cloud Volumes ONTAP HA</block>
+  <block id="785d0fce0928c7f48d41e39251b2e664" category="doc">Configurar pares de alta disponibilidad (HA) de Cloud Volumes ONTAP para la creación de grupos de ubicación en AWS</block>
+  <block id="d12cb5567e0d53f1e577fd04dbca36c7" category="paragraph">Las implementaciones de alta disponibilidad (HA) de Cloud Volumes ONTAP en una única zona de disponibilidad (AZ) de AWS pueden fallar y revertirse si falla la creación del grupo de ubicación. La creación del grupo de ubicación también falla y la implementación se revierte si el nodo de Cloud Volumes ONTAP y la instancia del mediador no están disponibles. Para evitarlo, puedes modificar la configuración para permitir que la implementación se complete incluso si falla la creación del grupo de ubicación.</block>
+  <block id="c202b1167855ffaf23f553b9ecd0c29b" category="summary">Traslada la facturación de Cloud Volumes ONTAP de NetApp Intelligent Services al listado independiente en AWS Marketplace, según tu suscripción y tu método de cobro.</block>
+  <block id="ae888af3cff4b70a82228ba30a161841" category="doc">Convertir suscripciones de NIS en suscripciones independientes de Cloud Volumes ONTAP en AWS</block>
+  <block id="b7d9caa0688260f82821ec1ed52a4e2c" category="paragraph">Traslada tu consumo de Cloud Volumes ONTAP del listado de NetApp Intelligent Services (NIS) al listado independiente de Cloud Volumes ONTAP (NSL) en AWS Marketplace.</block>
+  <block id="337650df47bda1ffa7be75d1aa8c7513" category="inline-link">modelo de suscripción múltiple</block>
+  <block id="11c0c64c6bca24fc286f11dcf800c4a6" category="paragraph">La oferta independiente es la vía de adquisición preferida para Cloud Volumes ONTAP en AWS Marketplace, ya que ofrece un modelo de suscripción específico. La oferta independiente solo admite la licencia Cloud Volumes ONTAP Essentials. Si quieres usar la licencia Cloud Volumes ONTAP Professional, NetApp Backup and Recovery o cualquier otro NetApp Data Services, como NetApp Disaster Recovery y NetApp Ransomware Resilience, debes seguir usando suscripciones NIS. Si quieres usar licencias Cloud Volumes ONTAP Essentials Primary o Essentials Secondary con servicios de datos, puedes usar tanto las ofertas NSL como las NIS en las compatibles<block ref="92f33c2b9e7ddd185cf6c1aa61016901" category="inline-link-rx"></block>.</block>
+  <block id="19a09844a6ab598aecd5446cb72338e9" category="paragraph">Una misma cuenta de NetApp Console puede tener varias suscripciones del marketplace a la vez. Si tienes una licencia Essentials para Cloud Volumes ONTAP, el sistema canaliza automáticamente los cargos por consumo a través de NSL, a menos que configures lo contrario en tus preferencias de facturación. Puedes utilizar estas combinaciones:</block>
+  <block id="56ee3495a32081ccb6d2376eab391bfa" category="cell">Listado</block>
+  <block id="b622ba7d90f3025a538b8ec0c8b397c6" category="list-text">Cloud Volumes ONTAP Essentials Primary</block>
+  <block id="bc8c00559c64bbd1ab3e5f234164628a" category="list-text">Cloud Volumes ONTAP Essentials Secondary</block>
+  <block id="88c6a525ed2fe399b147abf16c742553" category="paragraph">NSL con pago por uso (PAYGO) o contrato anual</block>
+  <block id="3803e8fceeeadbf4b5f800bd0b366c22" category="list-text">Licencia de Cloud Volumes ONTAP Professional</block>
+  <block id="e413eba49b15917b0c9dbf2620f3e66e" category="list-text">Recuperación ante desastres</block>
+  <block id="c36b12344113082dcf8a9786e36a3536" category="list-text">Resiliencia frente al ransomware</block>
+  <block id="e5e5a945280ecec3d7fe5db876557aea" category="paragraph">NIS con PAYGO o contrato anual</block>
+  <block id="60ad52e38cf5f0b390c3b8f0a1a2fc93" category="paragraph">Tanto Cloud Volumes ONTAP Essentials Primary/Essentials Secondary como Backup and Recovery u otros servicios de datos</block>
+  <block id="7cf8ac41dedafa8eadbc0c0a550f8f49" category="paragraph">NSL para Cloud Volumes ONTAP Essentials Primary/Essentials Secondary y NIS para Backup and Recovery o servicios de datos</block>
+  <block id="837f5eeb94f48fb787cd93c316f6abb0" category="paragraph">Revisa tu oferta actual y tu suscripción al marketplace, y calcula tus necesidades futuras de uso y licencias. Ten en cuenta lo siguiente:</block>
+  <block id="e51007f500f5fe9731e5853b27a5a67c" category="list-text">Tu licencia actual de Cloud Volumes ONTAP o tu método de facturación, que puede ser:</block>
+  <block id="59bcede5f47f09bb9862e65887896961" category="list-text">Aspectos básicos de Cloud Volumes ONTAP</block>
+  <block id="51f8387c68649a36048b2689eb222c9c" category="list-text">Cloud Volumes ONTAP Professional</block>
+  <block id="85f8aa528b875d49f1c9feeba9be4d50" category="list-text">Requisitos para Backup and Recovery o cualquier otro servicio de datos</block>
+  <block id="33c9f370b912e528cbd81baf6526aabb" category="list-text">El estado de tu contrato actual de NIS o NSL</block>
+  <block id="d743ec1cf37f02612964b6966715f923" category="list-text">La ficha de AWS Marketplace que está asociada actualmente a tu cuenta de NetApp Console</block>
+  <block id="ab135aa5587c442a331d4a7f12d60050" category="section-title">Convertir suscripciones NIS de Cloud Volumes ONTAP con una licencia Essentials</block>
+  <block id="713ce0f9f104441832c79b4dd1e142f4" category="paragraph">Utiliza este escenario si tienes una suscripción NIS PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials y no utilizas Backup and Recovery ni ningún otro servicio de datos. Tras la conversión, dispondrás de una suscripción NSL PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials.</block>
+  <block id="9228e387a3e6926a5e90ca4344ebac39" category="section-title">Convertir una suscripción PAYGO</block>
+  <block id="ffcc76a447262875ad4c474879e621e3" category="paragraph">Antes de la conversión, tienes una suscripción a Cloud Volumes ONTAP NIS PAYGO.</block>
+  <block id="56fa87404c12730ecd7dd2936ab3e9ff" category="list-text">Desde AWS Marketplace, suscríbete a la suscripción Cloud Volumes ONTAP NSL PAYGO y vincula la suscripción NSL a tu cuenta de NetApp Console. Consulta <block ref="6090cd5dc2e277d20ba5083153f46134" category="inline-link-macro-rx"></block>.</block>
+  <block id="a16c1152b003840c33e97f8322bae0c2" category="inline-link">Licenses and subscriptions: configurar las preferencias de facturación</block>
+  <block id="33554fe0643bfcc8f90c714f846b9384" category="list-text">En NetApp Console, ve a *Administration &gt; Licenses and subscriptions* y comprueba que la suscripción correcta tenga prioridad para la facturación de Cloud Volumes ONTAP. Consulta<block ref="e783318645ebdf5beb233a5aaeee30e9" category="inline-link-rx"></block>.</block>
+  <block id="1fd4d4b15e7b1f2d167f3c1174f42651" category="list-text">Comprueba el estado de cobro y de los derechos de uso.</block>
+  <block id="9a8368590ae1f8280feef72b7dd90701" category="inline-link">Licenses and subscriptions: eliminar una suscripción</block>
+  <block id="dc949b466360e0cc18ac9afa42cb42e0" category="list-text">Cancela la suscripción a NIS si ya no la necesitas. Consulta<block ref="1ba28f5fe560af95cd73c014baee08da" category="inline-link-rx"></block>.</block>
+  <block id="7c69cfaa4ef1e24e94adf4132c96f11d" category="section-title">Convertir un contrato anual o una oferta privada</block>
+  <block id="f087cccadd414afe69c6fab8f37b5e98" category="paragraph">Tienes un contrato anual de Cloud Volumes ONTAP NIS previo a la conversión.</block>
+  <block id="5bc4a3320dd1cacb87ab7b48fd9a2ddf" category="list-text">Solicita una oferta privada de sustitución o modificación para Cloud Volumes ONTAP a través del listado de NSL. Ponte en contacto con tu equipo comercial de NetApp.</block>
+  <block id="9268472feb4064981306c0934ad2c0d8" category="inline-link">Licenses and subscriptions: aceptar y configurar una oferta privada de AWS Marketplace</block>
+  <block id="4e6bd9ea9fd34f9ec557cad3f98a7e4a" category="list-text">Acepta la nueva oferta, activa la nueva suscripción y asocia la suscripción de NSL con tu cuenta de NetApp Console. Consulta<block ref="691ae850f5409e1682e96e6f661e4dd0" category="inline-link-rx"></block>.</block>
+  <block id="0c8039041b5c2dfd91aa1adda64723dc" category="list-text">Ve a *Administration &gt; Licenses and subscriptions* y comprueba que la suscripción correcta sea la preferida para la facturación de Cloud Volumes ONTAP. Consulta<block ref="e783318645ebdf5beb233a5aaeee30e9" category="inline-link-rx"></block>.</block>
+  <block id="af9ac15b96bb4817268e4aa6abc504f0" category="list-text">Comprueba las preferencias de cobro y facturación.</block>
+  <block id="17535ec7ba18455b537124cf53347056" category="section-title">Convertir las suscripciones a Cloud Volumes ONTAP Essentials que usan Backup</block>
+  <block id="670f1fd587a96ccc968b05fb03ae3342" category="paragraph">Utiliza este escenario si tienes una suscripción NIS PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials y tienes habilitado Backup and Recovery o cualquier otro servicio de datos. Después de la conversión, usarás una suscripción NSL PAYGO o anual para Cloud Volumes ONTAP y una suscripción NIS para Backup and Recovery o los servicios de datos.</block>
+  <block id="d7bc03393776fc45d9ef5c0696c06284" category="list-text">Suscríbete a la oferta NSL PAYGO para Cloud Volumes ONTAP desde AWS Marketplace. Consulta <block ref="6090cd5dc2e277d20ba5083153f46134" category="inline-link-macro-rx"></block>.</block>
+  <block id="30e3db58071a27da5560278ac9bb5daa" category="list-text">Mantén tu suscripción a NIS para Backup and Recovery, o añade una si aún no la tienes.</block>
+  <block id="42e1895061b98a84cf5e43ea012b483c" category="inline-link">Licenses and subscriptions: vincular una suscripción a una cuenta de consola</block>
+  <block id="1ddbe4a14fadb4b65a6855331ad60180" category="list-text">Asocia ambas suscripciones a la misma cuenta de NetApp Console. Consulta<block ref="4e41dee64d19f498c3e95227f4b50ae6" category="inline-link-rx"></block>.</block>
+  <block id="8f9f7d5bb115041e57a8b6da18cfb699" category="inline-link">Licenses and subscriptions: comprueba las preferencias de facturación</block>
+  <block id="b37c66446eea563f03cfd61d100c784f" category="list-text">Comprueba las preferencias de cobro y facturación. Consulta<block ref="3a89b5aceac12d800afc506c76ffc30f" category="inline-link-rx"></block>.</block>
+  <block id="79c9150c12324ba2601d2e9089f85853" category="inline-link">Licenses and subscriptions: facturación flexible para Cloud Volumes ONTAP y los servicios de datos en AWS</block>
+  <block id="95858148522f311a1e783a99398670d7" category="list-text">Comprueba que los cargos de Cloud Volumes ONTAP se carguen a la suscripción NSL y que los cargos por servicios de datos se carguen a la suscripción NIS. Consulta<block ref="94d6cb0616e5102ff25eb990f4a78558" category="inline-link-rx"></block>.</block>
+  <block id="af545e665569ac298868dcc7e8e825a5" category="paragraph">Dispones de un contrato anual de Cloud Volumes ONTAP NIS o de una oferta privada antes de la conversión.</block>
+  <block id="8890e427bcdae02f4e9641e650080501" category="list-text">Consigue o mantén una suscripción válida de NIS para Backup and Recovery de una de las siguientes formas:</block>
+  <block id="b6558bb45cf061d90d63b5c139bec62f" category="list-text">A través de una suscripción a NIS PAYGO</block>
+  <block id="ae1af9794687a7f484ce1ae91b52847d" category="list-text">A través de una oferta privada de NIS nueva o modificada que incluya Backup and Recovery u otros servicios de datos</block>
+  <block id="eeea7eba55e242aafba10670bce1ebce" category="inline-link">configuración de múltiples suscripciones</block>
+  <block id="8a009a3cfb5e8f7e074fb59ead59f09f" category="paragraph">Tienes una versión compatible<block ref="b7b37e283e1062029828c0c2de5146a5" category="inline-link-rx"></block>.</block>
+  <block id="21f50e75a7875d18980f74b6cd1b5ff2" category="section-title">Convertir suscripciones a Cloud Volumes ONTAP Professional sin servicios de datos</block>
+  <block id="042c3431935b885b27110a241b4d7712" category="paragraph">Si tienes una suscripción Cloud Volumes ONTAP NIS con una licencia Professional y no usas activamente ni tienes pensado usar Backup and Recovery ni ningún otro servicio de datos, debes cambiar tu método de cobro de Professional a Essentials. El estado objetivo preferido es una suscripción Cloud Volumes ONTAP NSL con una licencia Essentials.</block>
+  <block id="59c828f10d9bd537444323ef1ead1318" category="admonition">Debes completar la conversión de Professional a Essentials antes de que caduque la suscripción a NIS o antes de eliminarla.</block>
+  <block id="1e14f1d35c74a851586056fd880bd8e1" category="paragraph">Si no cambias tu método de recarga:</block>
+  <block id="748898ae7b7c083e7aadae3d90b1dcee" category="list-text">Tu sistema Cloud Volumes ONTAP seguirá facturándose a través de la licencia NIS Professional existente.</block>
+  <block id="33fca55dcd56fc69aa1100ed480112b0" category="list-text">No dispondrás de una vía de facturación Professional válida para seguir cobrando el uso de Cloud Volumes ONTAP.</block>
+  <block id="2c88551e7f625f83004caf95eab0017e" category="list-text">Es posible que el flujo de trabajo de conversión deje de estar disponible una vez que caduque la suscripción a NIS.</block>
+  <block id="c812ddc39cb2fd7d0f51d03af943738a" category="section-title">Convertir un paquete Professional con suscripción PAYGO</block>
+  <block id="9126bb34b515dbc403be1eaecd574a35" category="inline-link">Licenses and subscriptions: cambiar los métodos de pago</block>
+  <block id="ab9c9eb7204574687b0816044fcde6b4" category="list-text">Cambia el método de facturación de Professional a Essentials. Consulta<block ref="9b31e27de340ae02845480bda5f99b91" category="inline-link-rx"></block>.</block>
+  <block id="c858dc10a6a60cc88f112871c06ac541" category="list-text">Vincula la suscripción de NSL con tu cuenta de NetApp Console. Consulta<block ref="4e41dee64d19f498c3e95227f4b50ae6" category="inline-link-rx"></block>.</block>
+  <block id="42b58eb30095379156ff4507b3984fcb" category="list-text">Comprueba las preferencias de cobro y facturación. Consulta<block ref="94d6cb0616e5102ff25eb990f4a78558" category="inline-link-rx"></block>.</block>
+  <block id="399aae2ae39db69243ce6c9bccabce9d" category="list-text">Solicita una oferta privada de sustitución o modificación para Cloud Volumes ONTAP Essentials a través de NSL. Ponte en contacto con tu equipo de cuentas de NetApp.</block>
+  <block id="eae3c850039cfe958563ecb94a21720f" category="paragraph">Descubre qué debes hacer si encuentras los siguientes problemas:</block>
+  <block id="067fc58c3f9faa49fca09ada3488a34b" category="section-title">Tienes un paquete Cloud Volumes ONTAP Professional</block>
+  <block id="ad9af0602496fe49e45123f718572570" category="paragraph">La conversión de Professional a Essentials es la única opción de conversión compatible si tienes una suscripción a Cloud Volumes ONTAP y quieres cambiar a NSL. Para dejar de usar las funciones de Professional y pasar a Essentials, tienes que cambiar el método de cobro de Professional a Essentials:</block>
+  <block id="fa858089ab60ec176480b8ea8f032068" category="paragraph"><block ref="9d38308e65dc5763d6dfebbca494cfa4" category="inline-link-rx"></block>.</block>
+  <block id="ba7f4e8449c3ffa653e943695c332382" category="section-title">Los sistemas siguen usando los paquetes Professional incluso después de la suscripción a NSL</block>
+  <block id="4ef987ed5770ee294dc7e99aa930d44b" category="paragraph">Este comportamiento es el esperado. NSL solo es compatible con el paquete de licencias Essentials. Realiza una de las siguientes acciones:</block>
+  <block id="1df5a4e29bbaf4256dc2821efe0d64eb" category="list-text">Sigue facturando el paquete Professional a través de la suscripción de NIS.</block>
+  <block id="c958ae98d76d77bf2cd745bef8c701f9" category="section-title">Utilizas Backup and Recovery o servicios de datos y quieres pasarte a NSL</block>
+  <block id="005e5930d0715ff054b07d19d9b0d0fa" category="inline-link">Licenses and subscriptions: gestionar las preferencias de facturación</block>
+  <block id="cff98273bffb9daab2b2c38fa23f7f90" category="paragraph">Sigue usando la suscripción de NIS para Backup and Recovery o servicios de datos, y usa la suscripción de NSL para Cloud Volumes ONTAP en un modelo de múltiples suscripciones. Consulta<block ref="74fa998026b6cb97671377ed2cabb165" category="inline-link-rx"></block>.</block>
+  <block id="58e2f0c581ba69d0803ad140fc2d7289" category="doc">Convertir las licencias de Cloud Volumes ONTAP basadas en nodos a licencias basadas en capacidad</block>
+  <block id="7f9da09dbae147c336e0451e5e9f44c6" category="doc">Habilitar el cifrado de red del clúster de backend para Cloud Volumes ONTAP</block>
+  <block id="28dd3c86492dce54400dea0063805398" category="doc">Utiliza Azure Private Link o los puntos de conexión de servicio con Cloud Volumes ONTAP</block>
+  <block id="b54275047d1fe06248fd15dc8116aeeb" category="doc">Cifra los volúmenes de Cloud Volumes ONTAP con el cifrado de NetApp</block>
+  <block id="c56cdc504add6fe934d608152bd376a9" category="doc">Verifica la firma de la imagen de Azure para Cloud Volumes ONTAP en Linux</block>
+  <block id="c4d86f96e530f6ed6d572c2f813e87db" category="doc">Verifica la firma de la imagen de Azure para Cloud Volumes ONTAP en macOS</block>
+  <block id="e677aac4aaafc90616c8819150b1759f" category="doc">Convertir las implementaciones de Cloud Volumes ONTAP a Infrastructure Manager</block>
+  <block id="5eaccb01010926a660dd6cc8e22d6f6f" category="doc">Obtén ayuda con Cloud Volumes ONTAP</block>
+  <block id="4c015cb055809ee865e6639b7540c8b1" category="doc">Empieza a utilizar Cloud Volumes ONTAP en AWS</block>
+  <block id="794498a601ca64cfd80cd3e4d5830692" category="doc">Empieza a utilizar Cloud Volumes ONTAP en Azure</block>
+  <block id="dc3a3b69be7ee6be922664e8486d08a1" category="doc">Empieza a utilizar Cloud Volumes ONTAP en Google Cloud</block>
+  <block id="e59a1609bab49b796852cd69501165f4" category="doc">Mejora las configuraciones de Cloud Volumes ONTAP en Azure con Workload Factory</block>
+  <block id="6d9e96987b88cdcb232b7970bf4c20b7" category="doc">Gestiona máquinas virtuales de almacenamiento para Cloud Volumes ONTAP en Google Cloud</block>
+  <block id="2bb93fa90bb8d3d929f5cd1869b38c89" category="doc">Gestionar máquinas virtuales de almacenamiento en Cloud Volumes ONTAP</block>
+  <block id="65303dd4f66fa8179300ad7d4523991a" category="doc">Mover un grupo de recursos de Cloud Volumes ONTAP en Azure</block>
+  <block id="e275a348cfbea01fb5c1c502c1189381" category="doc">Activar la protección contra el ransomware para Cloud Volumes ONTAP</block>
+  <block id="10402976e7f91dbb78068c4c6ee576c6" category="doc">Segrega el tráfico de SnapMirror para Cloud Volumes ONTAP en Azure</block>
+  <block id="a0f0a1e643b185693f6e81fc1393790c" category="doc">Utiliza claves de cifrado gestionadas por el cliente con Cloud Volumes ONTAP</block>
+  <block id="9cecfa756697109a50bac4527ce46a67" category="doc">Regístrate para recibir asistencia técnica con Cloud Volumes ONTAP</block>
+  <block id="75932bbaa09f32468aa9d35c3ccc4837" category="doc">Traslada los datos inactivos de Cloud Volumes ONTAP a un almacenamiento de objetos de bajo coste</block>
+  <block id="74f9aca10e2756e0a6e4f98283b16ab2" category="doc">Cambiar el nivel de rendimiento del disco SSD Premium para Cloud Volumes ONTAP en Azure</block>
+  <block id="561024775ce4912cba9fe28384d03237" category="doc">Verifica las imágenes de Google Cloud para Cloud Volumes ONTAP con OpenSSL</block>
+  <block id="45158acc9812c40a91f41bbdad469d0f" category="sidebar">Convertir suscripciones NIS en suscripciones independientes en AWS</block>
 </blocks>

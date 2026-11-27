@@ -4,7 +4,7 @@ permalink: reference-vpc-service-controls-gcp.html
 keywords: vpc, service controls, vpc-sc, google, psc, private service connect 
 summary: Al elegir bloquear su entorno de Google con controles de servicio de VPC, debe comprender cómo interactúan NetApp Console y Cloud Volumes ONTAP con las API de Google, así como también cómo configurar su parámetro de servicio para implementar Cloud Volumes ONTAP. 
 ---
-= Configurar controles de servicio de VPC para implementar Cloud Volumes ONTAP en Google Cloud
+= Configura los controles de servicio de VPC para Cloud Volumes ONTAP en Google Cloud
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

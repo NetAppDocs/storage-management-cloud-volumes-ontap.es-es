@@ -4,7 +4,7 @@ permalink: task-file-verification-mac.html
 keywords: Azure, image, VHD, file signature verification, encryption, sha256, ONTAP, Cloud Volumes, CLI, macOS 
 summary: Verifique la firma de un archivo VHD exportado a través de la herramienta de resumen de imágenes de Cloud Volumes ONTAP en macOS 
 ---
-= Verificar la firma de la imagen de Azure Marketplace para Cloud Volumes ONTAP en macOS
+= Verifica la firma de la imagen de Azure para Cloud Volumes ONTAP en macOS
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

@@ -4,7 +4,7 @@ permalink: task-protecting-ransomware.html
 keywords: snapshot policy, ransomware, protection, fpolicy, block, extension, attacks, arp, autonomous, monitor, alert, attacks, Cloud Volumes ONTAP 
 summary: Los ataques de ransomware pueden costarle a una empresa tiempo, recursos y reputación. La consola le permite implementar la solución NetApp para ransomware, que proporciona herramientas efectivas para visibilidad, detección y remediación. 
 ---
-= Habilite las soluciones de protección contra ransomware de NetApp para Cloud Volumes ONTAP
+= Activar la protección contra el ransomware para Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

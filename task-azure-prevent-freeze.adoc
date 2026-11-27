@@ -4,7 +4,7 @@ permalink: task-azure-prevent-freeze.html
 keywords: Azure, maintenance event, HA, takeover, giveback, freeze, disruption 
 summary: Evita interrupciones durante el mantenimiento de Azure desactivando la toma de control automática y la devolución automática de un par HA de Cloud Volumes ONTAP. 
 ---
-= Evita interrupciones durante el mantenimiento de Azure para los pares de HA de Cloud Volumes ONTAP
+= Evita las interrupciones por mantenimiento de Azure en los pares de alta disponibilidad (HA) de Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

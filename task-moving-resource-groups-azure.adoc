@@ -4,7 +4,7 @@ permalink: task-moving-resource-groups-azure.html
 keywords: move resource groups, azure, remove system, resource groups, azure console, Azure subscriptions 
 summary: Cloud Volumes ONTAP admite movimientos de grupos de recursos de Azure, pero el flujo de trabajo se realiza únicamente en la consola de Azure. 
 ---
-= Mover un grupo de recursos de Azure para Cloud Volumes ONTAP en la consola de Azure
+= Mover un grupo de recursos de Cloud Volumes ONTAP en Azure
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

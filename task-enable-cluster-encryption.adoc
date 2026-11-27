@@ -4,7 +4,7 @@ permalink: task-enable-cluster-encryption.html
 keywords: Backend cluster network encryption, encryption, security, TLS, IPsec, CSM, kTLS, backend encryption 
 summary: Activa el cifrado de red del clúster de backend para proteger el tráfico del clúster de Cloud Volumes ONTAP que aún no esté protegido por IPsec de ONTAP. 
 ---
-= Habilita el cifrado de red del clúster de backend para Cloud Volumes ONTAP en Azure y Google Cloud
+= Habilitar el cifrado de red del clúster de backend para Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

@@ -1,0 +1,224 @@
+---
+sidebar: sidebar 
+permalink: task-convert-nis-nsl.html 
+keywords: NIS, NSL, NetApp Intelligent Services, standalone listing, marketplace subscription, migrate, convert, charging method, Essentials, Professional, backup 
+summary: Traslada la facturación de Cloud Volumes ONTAP de NetApp Intelligent Services al listado independiente en AWS Marketplace, según tu suscripción y tu método de cobro. 
+---
+= Convertir suscripciones de NIS en suscripciones independientes de Cloud Volumes ONTAP en AWS
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ./media/
+
+
+[role="lead"]
+Traslada tu consumo de Cloud Volumes ONTAP del listado de NetApp Intelligent Services (NIS) al listado independiente de Cloud Volumes ONTAP (NSL) en AWS Marketplace.
+
+La oferta independiente es la vía de adquisición preferida para Cloud Volumes ONTAP en AWS Marketplace, ya que ofrece un modelo de suscripción específico. La oferta independiente solo admite la licencia Cloud Volumes ONTAP Essentials. Si quieres usar la licencia Cloud Volumes ONTAP Professional, NetApp Backup and Recovery o cualquier otro NetApp Data Services, como NetApp Disaster Recovery y NetApp Ransomware Resilience, debes seguir usando suscripciones NIS. Si quieres usar licencias Cloud Volumes ONTAP Essentials Primary o Essentials Secondary con servicios de datos, puedes usar tanto las ofertas NSL como las NIS en las compatibles https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["modelo de suscripción múltiple"^].
+
+Una misma cuenta de NetApp Console puede tener varias suscripciones del marketplace a la vez. Si tienes una licencia Essentials para Cloud Volumes ONTAP, el sistema canaliza automáticamente los cargos por consumo a través de NSL, a menos que configures lo contrario en tus preferencias de facturación. Puedes utilizar estas combinaciones:
+
+[cols="2*"]
+|===
+| Servicio | Listado 
+
+
+ a| 
+* Cloud Volumes ONTAP Essentials Primary
+* Cloud Volumes ONTAP Essentials Secondary
+
+ a| 
+NSL con pago por uso (PAYGO) o contrato anual
+
+
+
+ a| 
+* Licencia de Cloud Volumes ONTAP Professional
+* Copia de seguridad y recuperación
+* Recuperación ante desastres
+* Resiliencia frente al ransomware
+
+ a| 
+NIS con PAYGO o contrato anual
+
+
+
+ a| 
+Tanto Cloud Volumes ONTAP Essentials Primary/Essentials Secondary como Backup and Recovery u otros servicios de datos
+ a| 
+NSL para Cloud Volumes ONTAP Essentials Primary/Essentials Secondary y NIS para Backup and Recovery o servicios de datos
+
+|===
+.Antes de empezar
+Revisa tu oferta actual y tu suscripción al marketplace, y calcula tus necesidades futuras de uso y licencias. Ten en cuenta lo siguiente:
+
+* Tu licencia actual de Cloud Volumes ONTAP o tu método de facturación, que puede ser:
++
+** Aspectos básicos de Cloud Volumes ONTAP
+** Cloud Volumes ONTAP Professional
+
+
+* Requisitos para Backup and Recovery o cualquier otro servicio de datos
+* El estado de tu contrato actual de NIS o NSL
+* La ficha de AWS Marketplace que está asociada actualmente a tu cuenta de NetApp Console
+
+
+
+
+[[convert-cloud-volumes-ontap-nis-subscriptions-with-an-essentials-license]]
+== Convertir suscripciones NIS de Cloud Volumes ONTAP con una licencia Essentials
+
+Utiliza este escenario si tienes una suscripción NIS PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials y no utilizas Backup and Recovery ni ningún otro servicio de datos. Tras la conversión, dispondrás de una suscripción NSL PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials.
+
+
+
+[[convert-a-paygo-subscription]]
+=== Convertir una suscripción PAYGO
+
+Antes de la conversión, tienes una suscripción a Cloud Volumes ONTAP NIS PAYGO.
+
+.Pasos
+. Desde AWS Marketplace, suscríbete a la suscripción Cloud Volumes ONTAP NSL PAYGO y vincula la suscripción NSL a tu cuenta de NetApp Console. Consulta link:task-onboard-cvo-aws-marketplace.html["Implementa Cloud Volumes ONTAP mediante la ficha independiente en AWS Marketplace"].
+. En NetApp Console, ve a *Administration > Licenses and subscriptions* y comprueba que la suscripción correcta tenga prioridad para la facturación de Cloud Volumes ONTAP. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#set-billing-preferences["Licenses and subscriptions: configurar las preferencias de facturación"^].
+. Comprueba el estado de cobro y de los derechos de uso.
+. Cancela la suscripción a NIS si ya no la necesitas. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: eliminar una suscripción"^].
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== Convertir un contrato anual o una oferta privada
+
+Tienes un contrato anual de Cloud Volumes ONTAP NIS previo a la conversión.
+
+.Pasos
+. Solicita una oferta privada de sustitución o modificación para Cloud Volumes ONTAP a través del listado de NSL. Ponte en contacto con tu equipo comercial de NetApp.
+. Acepta la nueva oferta, activa la nueva suscripción y asocia la suscripción de NSL con tu cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: aceptar y configurar una oferta privada de AWS Marketplace"^].
+. Ve a *Administration > Licenses and subscriptions* y comprueba que la suscripción correcta sea la preferida para la facturación de Cloud Volumes ONTAP. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#set-billing-preferences["Licenses and subscriptions: configurar las preferencias de facturación"^].
+. Comprueba las preferencias de cobro y facturación.
+. Cancela la suscripción a NIS si ya no la necesitas. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: eliminar una suscripción"^].
+
+
+
+
+[[convert-cloud-volumes-ontap-essentials-subscriptions-that-use-backup]]
+== Convertir las suscripciones a Cloud Volumes ONTAP Essentials que usan Backup
+
+Utiliza este escenario si tienes una suscripción NIS PAYGO o anual con una licencia de Cloud Volumes ONTAP Essentials y tienes habilitado Backup and Recovery o cualquier otro servicio de datos. Después de la conversión, usarás una suscripción NSL PAYGO o anual para Cloud Volumes ONTAP y una suscripción NIS para Backup and Recovery o los servicios de datos.
+
+
+
+[[convert-a-paygo-subscription]]
+=== Convertir una suscripción PAYGO
+
+Antes de la conversión, tienes una suscripción a Cloud Volumes ONTAP NIS PAYGO.
+
+.Pasos
+. Suscríbete a la oferta NSL PAYGO para Cloud Volumes ONTAP desde AWS Marketplace. Consulta link:task-onboard-cvo-aws-marketplace.html["Implementa Cloud Volumes ONTAP mediante la ficha independiente en AWS Marketplace"].
+. Mantén tu suscripción a NIS para Backup and Recovery, o añade una si aún no la tienes.
+. Asocia ambas suscripciones a la misma cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: vincular una suscripción a una cuenta de consola"^].
+. Comprueba las preferencias de cobro y facturación. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#verify-billing-preferences["Licenses and subscriptions: comprueba las preferencias de facturación"^].
+. Comprueba que los cargos de Cloud Volumes ONTAP se carguen a la suscripción NSL y que los cargos por servicios de datos se carguen a la suscripción NIS. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: facturación flexible para Cloud Volumes ONTAP y los servicios de datos en AWS"^].
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== Convertir un contrato anual o una oferta privada
+
+Dispones de un contrato anual de Cloud Volumes ONTAP NIS o de una oferta privada antes de la conversión.
+
+.Pasos
+. Solicita una oferta privada de sustitución o modificación para Cloud Volumes ONTAP a través del listado de NSL. Ponte en contacto con tu equipo comercial de NetApp.
+. Consigue o mantén una suscripción válida de NIS para Backup and Recovery de una de las siguientes formas:
++
+** A través de una suscripción a NIS PAYGO
+** A través de una oferta privada de NIS nueva o modificada que incluya Backup and Recovery u otros servicios de datos
+
+
+. Acepta la nueva oferta, activa la nueva suscripción y asocia la suscripción de NSL con tu cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: aceptar y configurar una oferta privada de AWS Marketplace"^].
+. Asocia ambas suscripciones a la misma cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: vincular una suscripción a una cuenta de consola"^].
+. Comprueba las preferencias de cobro y facturación. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#verify-billing-preferences["Licenses and subscriptions: comprueba las preferencias de facturación"^].
+. Comprueba que los cargos de Cloud Volumes ONTAP se carguen a la suscripción NSL y que los cargos por servicios de datos se carguen a la suscripción NIS. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: facturación flexible para Cloud Volumes ONTAP y los servicios de datos en AWS"^].
+
+
+.Resultado
+Tienes una versión compatible https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["configuración de múltiples suscripciones"^].
+
+
+
+[[convert-cloud-volumes-ontap-professional-subscriptions-without-data-services]]
+== Convertir suscripciones a Cloud Volumes ONTAP Professional sin servicios de datos
+
+Si tienes una suscripción Cloud Volumes ONTAP NIS con una licencia Professional y no usas activamente ni tienes pensado usar Backup and Recovery ni ningún otro servicio de datos, debes cambiar tu método de cobro de Professional a Essentials. El estado objetivo preferido es una suscripción Cloud Volumes ONTAP NSL con una licencia Essentials.
+
+
+NOTE: Debes completar la conversión de Professional a Essentials antes de que caduque la suscripción a NIS o antes de eliminarla.
+
+Si no cambias tu método de recarga:
+
+* Tu sistema Cloud Volumes ONTAP seguirá facturándose a través de la licencia NIS Professional existente.
+* No dispondrás de una vía de facturación Professional válida para seguir cobrando el uso de Cloud Volumes ONTAP.
+* Es posible que el flujo de trabajo de conversión deje de estar disponible una vez que caduque la suscripción a NIS.
+
+
+
+
+[[convert-a-professional-package-with-paygo-subscription]]
+=== Convertir un paquete Professional con suscripción PAYGO
+
+.Pasos
+. Cambia el método de facturación de Professional a Essentials. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: cambiar los métodos de pago"^].
+. Suscríbete a la oferta NSL PAYGO para Cloud Volumes ONTAP desde AWS Marketplace. Consulta link:task-onboard-cvo-aws-marketplace.html["Implementa Cloud Volumes ONTAP mediante la ficha independiente en AWS Marketplace"].
+. Vincula la suscripción de NSL con tu cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: vincular una suscripción a una cuenta de consola"^].
+. Comprueba las preferencias de cobro y facturación. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: facturación flexible para Cloud Volumes ONTAP y los servicios de datos en AWS"^].
+. Cancela la suscripción a NIS si ya no la necesitas. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: eliminar una suscripción"^].
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== Convertir un contrato anual o una oferta privada
+
+.Pasos
+. Solicita una oferta privada de sustitución o modificación para Cloud Volumes ONTAP Essentials a través de NSL. Ponte en contacto con tu equipo de cuentas de NetApp.
+. Acepta la nueva oferta, activa la nueva suscripción y asocia la suscripción de NSL con tu cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: aceptar y configurar una oferta privada de AWS Marketplace"^].
+. Cambia el método de facturación de Professional a Essentials. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: cambiar los métodos de pago"^].
+. Vincula la suscripción de NSL con tu cuenta de NetApp Console. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: vincular una suscripción a una cuenta de consola"^].
+. Comprueba las preferencias de cobro y facturación. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: facturación flexible para Cloud Volumes ONTAP y los servicios de datos en AWS"^].
+. Cancela la suscripción a NIS si ya no la necesitas. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: eliminar una suscripción"^].
+
+
+
+
+[[troubleshooting]]
+== Solución de problemas
+
+Descubre qué debes hacer si encuentras los siguientes problemas:
+
+
+
+[[you-have-a-cloud-volumes-ontap-professional-package]]
+=== Tienes un paquete Cloud Volumes ONTAP Professional
+
+La conversión de Professional a Essentials es la única opción de conversión compatible si tienes una suscripción a Cloud Volumes ONTAP y quieres cambiar a NSL. Para dejar de usar las funciones de Professional y pasar a Essentials, tienes que cambiar el método de cobro de Professional a Essentials:
+
+https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: cambiar los métodos de pago"^].
+
+
+
+[[systems-use-professional-packages-even-after-nsl-subscription]]
+=== Los sistemas siguen usando los paquetes Professional incluso después de la suscripción a NSL
+
+Este comportamiento es el esperado. NSL solo es compatible con el paquete de licencias Essentials. Realiza una de las siguientes acciones:
+
+* Cambia el método de facturación de Professional a Essentials. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: cambiar los métodos de pago"^].
+* Sigue facturando el paquete Professional a través de la suscripción de NIS.
+
+
+
+
+[[you-use-backup-and-recovery-or-data-services-and-want-to-move-to-nsl]]
+=== Utilizas Backup and Recovery o servicios de datos y quieres pasarte a NSL
+
+Sigue usando la suscripción de NIS para Backup and Recovery o servicios de datos, y usa la suscripción de NSL para Cloud Volumes ONTAP en un modelo de múltiples suscripciones. Consulta https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html["Licenses and subscriptions: gestionar las preferencias de facturación"^].

@@ -4,7 +4,7 @@ permalink: reference-worm-snaplock.html
 keywords: WORM, SnapLock, Snapshot copies, 
 summary: 'Puede crear copias instantáneas a prueba de manipulaciones de archivos de escritura única y lectura múltiple (WORM) en un sistema Cloud Volumes ONTAP y conservar las instantáneas sin modificaciones durante un período de retención específico.' 
 ---
-= Cree copias instantáneas a prueba de manipulaciones de archivos WORM en Cloud Volumes ONTAP
+= Crear copias instantáneas a prueba de manipulaciones de archivos WORM en Cloud Volumes ONTAP
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
