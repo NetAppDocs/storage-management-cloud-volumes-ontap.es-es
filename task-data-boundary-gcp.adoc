@@ -1,0 +1,64 @@
+---
+sidebar: sidebar 
+permalink: task-data-boundary-gcp.html 
+keywords: regulatory requirements, assured workloads, data boundary, eu data boundary, data residency requirements, deployment manager permissions, data sovereignty 
+summary: Para cumplir los requisitos de residencia de datos y de restricciones de acceso, implementa Cloud Volumes ONTAP en un proyecto de Google Cloud gobernado por un paquete de controles de Assured Workloads. 
+---
+= Configura Cloud Volumes ONTAP con un Google Cloud Data Boundary
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Si tu organización tiene requisitos normativos que gobiernan la residencia de los datos y las restricciones de acceso, puedes implementar Cloud Volumes ONTAP en un proyecto de Google Cloud gobernado por un paquete de control de Assured Workloads. Con un paquete de control de Assured Workloads, los datos permanecen en tu proyecto y en la región que selecciones, a menos que configures la replicación entre regiones. Cloud Volumes ONTAP implementará nodos, discos y buckets de organización en niveles solo en las regiones que apliquen las políticas de la organización de Assured Workloads.
+
+La compatibilidad con los límites de datos de Google Cloud no conlleva ningún coste adicional por la licencia ni por las funciones de Cloud Volumes ONTAP. Se seguirán aplicando los costes de tu licencia de Cloud Volumes ONTAP y de la infraestructura de Google Cloud. Google gestiona por separado las condiciones de licencia y soporte técnico de Assured Workloads. Mantienes la custodia de tus claves de cifrado cuando utilizas claves gestionadas por el cliente de Google Cloud KMS o un gestor de claves externo a través de KMIP.
+
+
+
+[[supported-control-packages]]
+== Paquetes de control compatibles
+
+Actualmente, Cloud Volumes ONTAP es compatible con link:https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/eu-data-boundary["Paquete de control del límite de datos de la UE"^]. Asegúrate de que tu implementación se ajuste a las regiones del paquete de control de límites de la UE.
+
+
+
+[[permissions]]
+== Permisos
+
+* Desactiva la API de Deployment Manager.
+* Elimina cualquier permiso de IAM de Deployment Manager en link:https://docs.cloud.google.com/iam/docs/manage-access-service-accounts["la cuenta de servicio"^].
++
+
+TIP: Para consultar los permisos necesarios para la cuenta de servicio, consulta link:https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-gcp.html["Permisos de Google Cloud"^].
+
+
+
+
+
+[[deployment-requirements]]
+== Requisitos de implementación
+
+Si utilizas claves de cifrado gestionadas por el cliente, configura el anillo de Cloud KMS en una región compatible con el límite de datos y concede acceso a la cuenta de servicio de Cloud Volumes ONTAP. Para obtener más información, consulta link:task-setting-up-gcp-encryption.html["Utiliza claves de cifrado gestionadas por el cliente con Cloud Volumes ONTAP"].
+
+
+
+[[configure-the-assured-workloads-folder]]
+== Configurar la carpeta Assured Workloads
+
+Para configurar un límite de datos con tu implementación de Cloud Volumes ONTAP para Google Cloud, crea una carpeta Assured Workloads. Implementa Cloud Volumes ONTAP en un proyecto dentro de esa carpeta, en una región que permita el paquete de control. Para obtener más información, consulta link:https://docs.cloud.google.com/assured-workloads/docs/create-folder["Crear una nueva carpeta Assured Workloads"^].
+
+Google Cloud aplica los controles del paquete, como las regiones y los servicios permitidos, a los proyectos de esa carpeta. La red, la clave de cifrado y la configuración de acceso deben mantenerse dentro del límite y de las regiones permitidas.
+
+.Información relacionada
+* link:https://docs.cloud.google.com/assured-workloads/docs/data-boundaries["Límites de datos de Google Cloud"]
+* link:https://docs.cloud.google.com/assured-workloads/docs/create-folder["Crear una nueva carpeta Assured Workloads"^]
+* link:task-planning-your-config-gcp.html["Planifique su configuración de Cloud Volumes ONTAP en Google Cloud"]
+* link:task-deploying-gcp.html["Lanzamiento de Cloud Volumes ONTAP en Google Cloud"]
+* link:https://docs.cloud.google.com/iam/docs/manage-access-service-accounts["Gestiona el acceso a las cuentas de servicio en Google Cloud"^]
+* link:https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-gcp.html["Permisos de Google Cloud"^]
+

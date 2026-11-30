@@ -20,6 +20,24 @@ Las mejoras descritas en esta página son específicas de la gestión de Cloud V
 
 
 
+[[30-november-2026]]
+== 30 noviembre 2026
+
+
+
+[[support-for-google-cloud-data-boundary]]
+=== Compatibilidad con el límite de datos de Google Cloud
+
+Ahora puedes implementar Cloud Volumes ONTAP en proyectos de Google Cloud gobernados por un paquete de control de Assured Workloads. De este modo, las cargas de trabajo de Cloud Volumes ONTAP operan con los mismos controles de residencia de datos y de acceso que tu organización aplica al resto de sus cargas de trabajo en Google Cloud.
+
+Cloud Volumes ONTAP admite actualmente el paquete de control EU Data Boundary.
+
+La compatibilidad con los límites de datos no conlleva ninguna licencia nueva de Cloud Volumes ONTAP ni ningún cargo por función. Tu licencia de Cloud Volumes ONTAP y los cargos de la infraestructura de Google Cloud se siguen aplicando. Google gestiona por separado las condiciones de licencia y soporte de Assured Workloads.
+
+Para obtener más información, consulta link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-data-boundary-gcp.html["Configurar Cloud Volumes ONTAP con un límite de datos de Google Cloud"^].
+
+
+
 [[24-november-2026]]
 == 24 noviembre 2026
 
