@@ -133,7 +133,7 @@ NOTE: Para conocer la capacidad máxima del sistema y los límites de capacidad 
 |===
 
 
-| Instancia | Máximo de discos por nodo | Capacidad máxima del sistema solo con discos 
+| Instancia | Número máximo de discos admitidos por nodo | Capacidad máxima del sistema solo con discos 
 
 
 | instancias c5, m5 y r5 | 21 | 336 TiB 
@@ -156,7 +156,7 @@ NOTE: Para conocer la capacidad máxima del sistema y los límites de capacidad 
 |===
 
 
-| Instancia | Máximo de discos por nodo | Capacidad máxima del sistema solo con discos 
+| Instancia | Número máximo de discos admitidos por nodo | Capacidad máxima del sistema solo con discos 
 
 
 | instancias c5, m5 y r5 | 18 | 288 TiB 
@@ -188,7 +188,7 @@ Las regiones de AWS Secret Cloud y Top Secret Cloud admiten compras de varias li
 
 [cols="18,18,32,32"]
 |===
-| Instancia | Máximo de discos por nodo | Capacidad máxima del sistema solo con discos | Capacidad máxima del sistema con discos y organización en niveles de datos 
+| Instancia | Número máximo de discos admitidos por nodo | Capacidad máxima del sistema solo con discos | Capacidad máxima del sistema con discos y organización en niveles de datos 
 
 
 | instancias c5, m5 y r5 | 21 ^1^ | 336 TiB | 368 TiB 
@@ -210,7 +210,7 @@ Las regiones de AWS Secret Cloud y Top Secret Cloud admiten compras de varias li
 
 [cols="18,18,16,16,16,16"]
 |===
-| Instancia | Máximo de discos por nodo 2+| Capacidad máxima del sistema con una licencia 2+| Capacidad máxima del sistema con varias licencias 
+| Instancia | Número máximo de discos admitidos por nodo 2+| Capacidad máxima del sistema con una licencia 2+| Capacidad máxima del sistema con varias licencias 
 
 
 2+|  | *Solo discos* | *Discos + data tiering* | *Solo discos* | *Discos + data tiering* 
@@ -235,7 +235,7 @@ Las regiones de AWS Secret Cloud y Top Secret Cloud admiten compras de varias li
 
 [cols="18,18,32,32"]
 |===
-| Instancia | Máximo de discos por nodo | Capacidad máxima del sistema solo con discos | Capacidad máxima del sistema con discos y organización en niveles de datos 
+| Instancia | Número máximo de discos admitidos por nodo | Capacidad máxima del sistema solo con discos | Capacidad máxima del sistema con discos y organización en niveles de datos 
 
 
 | instancias c5, m5 y r5 | 18 ^1^ | 288 TiB | 368 TiB 
@@ -257,7 +257,7 @@ Las regiones de AWS Secret Cloud y Top Secret Cloud admiten compras de varias li
 
 [cols="18,18,16,16,16,16"]
 |===
-| Instancia | Máximo de discos por nodo 2+| Capacidad máxima del sistema con una licencia 2+| Capacidad máxima del sistema con varias licencias 
+| Instancia | Número máximo de discos admitidos por nodo 2+| Capacidad máxima del sistema con una licencia 2+| Capacidad máxima del sistema con varias licencias 
 
 
 2+|  | *Solo discos* | *Discos + data tiering* | *Solo discos* | *Discos + data tiering* 
@@ -332,7 +332,7 @@ Las instancias enumeradas a continuación son para las familias de instancias c5
 
 [cols="6*"]
 |===
-| Configuración | Tipo de instancia | IPs privadas máximas por interfaz | IPs restantes después del despliegue ^1^ | Máximo de VMs de almacenamiento sin una mgmt LIF ^2,3^ | Máximo de VMs de almacenamiento con una mgmt LIF ^2,3^ 
+| Configuración | Tipo de instancia | Número máximo de direcciones IP privadas por interfaz | Número de direcciones IP restantes tras el despliegue ^1^ | Número máximo de máquinas virtuales de almacenamiento sin una LIF de mgmt ^2,3^ | Número máximo de máquinas virtuales de almacenamiento con un mgmt LIF ^2,3^ 
 
 
 .9+| *Nodo único* | *.xlarge | 15 | 9 | 10 | 5 
