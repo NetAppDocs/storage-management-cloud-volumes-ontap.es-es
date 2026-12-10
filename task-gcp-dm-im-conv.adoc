@@ -144,6 +144,7 @@ includedPermissions:
 - compute.instanceGroups.get
 - compute.instances.get
 - compute.regionBackendServices.get
+- compute.resourcePolicies.get
 - config.deployments.create
 - config.deployments.get
 - config.deployments.getLock
@@ -175,7 +176,7 @@ Si estás ejecutando la herramienta en modo privado o en un entorno protegido, a
 .Incluir permisos adicionales para implementaciones entre proyectos (agente de NetApp Console en un proyecto y Cloud Volumes ONTAP en otro)
 [%collapsible]
 ====
-En una implementación entre proyectos, creas el archivo YAML anterior para el proyecto del agente de NetApp Console. Tienes que crear un segundo archivo YAML con los siguientes permisos para el proyecto en el que se encuentran los recursos de Cloud Volumes ONTAP:
+En una implementación entre proyectos, crea el archivo YAML anterior para el proyecto del agente de NetApp Console. Debes crear un segundo archivo YAML con los siguientes permisos para el proyecto en el que se encuentran los recursos de Cloud Volumes ONTAP:
 
 [source, cli]
 ----
@@ -190,6 +191,7 @@ includedPermissions:
 - compute.instanceGroups.get
 - compute.instances.get
 - compute.regionBackendServices.get
+- compute.resourcePolicies.get
 - deploymentmanager.deployments.get
 - deploymentmanager.deployments.list
 - deploymentmanager.manifests.get
