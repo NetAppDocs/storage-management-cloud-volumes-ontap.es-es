@@ -14,35 +14,28 @@ summary: Habilita la característica VMOrchestratorZonalMultiFD en Azure para im
 
 
 [role="lead"]
-Para implementar instancias de VM de Cloud Volumes ONTAP en zonas de disponibilidad (AZ) únicas con almacenamiento con redundancia local (LRS) en Azure, activa la función  `Microsoft.Compute/VMOrchestratorZonalMultiFD` para tus suscripciones. En modo de alta disponibilidad (HA), esta función te permite implementar nodos en dominios de error independientes dentro de la misma zona de disponibilidad.
+Para implementar instancias de Cloud Volumes ONTAP VM en zonas de disponibilidad (AZ) únicas con almacenamiento con redundancia local (LRS) en Azure, activa la función Microsoft `Microsoft.Compute/VMOrchestratorZonalMultiFD` para tus suscripciones. En modo de alta disponibilidad (HA), esta función te permite implementar nodos en dominios de error independientes dentro de la misma zona de disponibilidad.
 
 A menos que active esta función, la implementación zonal no se produce y la implementación no zonal de LRS anterior se vuelve efectiva.
 
 Para obtener información sobre la implementación de VM en una única zona de disponibilidad, consulta link:concept-ha-azure.html["Pares de alta disponibilidad en Azure"].
 
-
-NOTE: Realiza esta tarea como un usuario con privilegios de "Owner".
+Sigue estos pasos como un usuario con privilegios de "Owner":
 
 .Pasos
-. Accede a Azure Cloud Shell desde el portal de Azure. Para obtener instrucciones detalladas, consulta https://learn.microsoft.com/en-us/azure/cloud-shell/get-started/["Documentación de Microsoft Azure: Introducción a Azure Cloud Shell"^].
-. Registra la `Microsoft.Compute/VMOrchestratorZonalMultiFD` característica configurando el ámbito de la cuenta y luego registrando la característica:
+. Accede a Azure Cloud Shell desde el portal de Azure. Para obtener más información, consulta https://learn.microsoft.com/en-us/azure/cloud-shell/get-started/["Documentación de Microsoft Azure: Introducción a Azure Cloud Shell"^].
+. Regístrate en la `Microsoft.Compute/VMOrchestratorZonalMultiFD` función ejecutando este comando:
 +
-[source, cli]
-----
-az account set -s _<Azure_subscription_name_or_ID>_
-az feature register --name VMOrchestratorZonalMultiFD --namespace Microsoft.Compute
-----
-. Comprueba el estado del registro con el comando  `az feature show -n VMOrchestratorZonalMultiFD --namespace Microsoft.Compute`. Si el registro se realizó correctamente, el resultado será similar a este ejemplo:
+[]
+====
+az account set -s _<Azure_subscription_name_or_ID>_ az feature register --name VMOrchestratorZonalMultiFD --namespace Microsoft.Compute
+
+====
+. Comprueba el estado del registro ejecutando este comando, que muestra un resultado similar a este ejemplo:
 +
-[source, cli]
-----
-{
-  "id": "/subscriptions/_<ID>_/providers/Microsoft.Features/providers/Microsoft.Compute/features/VMOrchestratorZonalMultiFD",
-  "name": "Microsoft.Compute/VMOrchestratorZonalMultiFD",
-  "properties": {
-    "state": "Registered"
-  },
-  "type": "Microsoft.Features/providers/features"
-}
-----
+[]
+====
+az feature show -n VMOrchestratorZonalMultiFD --namespace Microsoft.Compute { "id": "/subscriptions/_<ID>_/providers/Microsoft.Features/providers/Microsoft.Compute/features/VMOrchestratorZonalMultiFD", "name": "Microsoft.Compute/VMOrchestratorZonalMultiFD", "properties": { "state": "Registered" }, "type": "Microsoft.Features/providers/features" }
+
+====
 
